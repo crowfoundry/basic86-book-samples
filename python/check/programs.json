@@ -1,0 +1,1741 @@
+{
+ "programs": [
+  {
+   "kind": "example",
+   "name": "ch02_ex1",
+   "file": "examples/ch02_ex1.py",
+   "where": "chapter 2, \"A new boy in Room 14\"",
+   "stdin": null,
+   "expected": "Edgar, meet the ZM-801.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch02_ex2",
+   "file": "examples/ch02_ex2.py",
+   "where": "chapter 2, \"A new boy in Room 14\"",
+   "stdin": null,
+   "expected": "U( o o )U\n   ( Y )\n    ---",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch02_ex3",
+   "file": "examples/ch02_ex3.py",
+   "where": "chapter 2, \"A new boy in Room 14\"",
+   "stdin": null,
+   "expected": null,
+   "error": "NameError"
+  },
+  {
+   "kind": "example",
+   "name": "ch03_ex1",
+   "file": "examples/ch03_ex1.py",
+   "where": "chapter 3, \"How this book works\"",
+   "stdin": null,
+   "expected": "Hello from the ZM-801!\nToday I start programming.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch04_ex1",
+   "file": "examples/ch04_ex1.py",
+   "where": "chapter 4, \"Needles, yarn and a drawer\"",
+   "stdin": null,
+   "expected": "Memory: 64 KB\n7\n3 + 4",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch05_ex1",
+   "file": "examples/ch05_ex1.py",
+   "where": "chapter 5, \"A knitting pattern is a program\"",
+   "stdin": null,
+   "expected": "====================\nK2 P2 K2 P2 K2 P2 K2 P2 K2 P2\n====================",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch06_ex1",
+   "file": "examples/ch06_ex1.py",
+   "where": "chapter 6, \"A name tag on a thing\"",
+   "stdin": null,
+   "expected": "Option ate 3 biscuits.\nbiscuits",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch06_ex2",
+   "file": "examples/ch06_ex2.py",
+   "where": "chapter 6, \"A name tag on a thing\"",
+   "stdin": null,
+   "expected": "Option ate 5 biscuits.\nOption wants 5 more.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch06_ex3",
+   "file": "examples/ch06_ex3.py",
+   "where": "chapter 6, \"A name tag on a thing\"",
+   "stdin": null,
+   "expected": null,
+   "error": "NameError"
+  },
+  {
+   "kind": "example",
+   "name": "ch07_ex1",
+   "file": "examples/ch07_ex1.py",
+   "where": "chapter 7, \"Tags that move\"",
+   "stdin": null,
+   "expected": "In the bag: 3\nIn the bag: 2",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch07_ex2",
+   "file": "examples/ch07_ex2.py",
+   "where": "chapter 7, \"Tags that move\"",
+   "stdin": null,
+   "expected": "Scarf rows: 24",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch07_ex3",
+   "file": "examples/ch07_ex3.py",
+   "where": "chapter 7, \"Tags that move\"",
+   "stdin": null,
+   "expected": "Edgar Edgar",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch08_ex1",
+   "file": "examples/ch08_ex1.py",
+   "where": "chapter 8, \"Kinds of things\"",
+   "stdin": null,
+   "expected": null,
+   "error": "TypeError"
+  },
+  {
+   "kind": "example",
+   "name": "ch08_ex2",
+   "file": "examples/ch08_ex2.py",
+   "where": "chapter 8, \"Kinds of things\"",
+   "stdin": null,
+   "expected": "1.52 float\nTrue bool",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch08_ex3",
+   "file": "examples/ch08_ex3.py",
+   "where": "chapter 8, \"Kinds of things\"",
+   "stdin": null,
+   "expected": "36\n121212\n121",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch08_ex4",
+   "file": "examples/ch08_ex4.py",
+   "where": "chapter 8, \"Kinds of things\"",
+   "stdin": null,
+   "expected": "Next year: 13\n12.0",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch09_ex1",
+   "file": "examples/ch09_ex1.py",
+   "where": "chapter 9, \"The reader who reads as it goes\"",
+   "stdin": null,
+   "expected": null,
+   "error": "NameError"
+  },
+  {
+   "kind": "example",
+   "name": "ch10_ex1",
+   "file": "examples/ch10_ex1.py",
+   "where": "chapter 10, \"Sums, shares and leftovers\"",
+   "stdin": null,
+   "expected": "14\n20\n1024\n4.0",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch10_ex2",
+   "file": "examples/ch10_ex2.py",
+   "where": "chapter 10, \"Sums, shares and leftovers\"",
+   "stdin": null,
+   "expected": "Each dog: 3\nLeft over: 2\n(3, 2)",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch10_ex3",
+   "file": "examples/ch10_ex3.py",
+   "where": "chapter 10, \"Sums, shares and leftovers\"",
+   "stdin": null,
+   "expected": "Last digit: 9\nTens digit: 1\n7 min 17 s",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch10_ex4",
+   "file": "examples/ch10_ex4.py",
+   "where": "chapter 10, \"Sums, shares and leftovers\"",
+   "stdin": null,
+   "expected": "1267650600228229401496703205376",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch10_ex5",
+   "file": "examples/ch10_ex5.py",
+   "where": "chapter 10, \"Sums, shares and leftovers\"",
+   "stdin": null,
+   "expected": null,
+   "error": "ZeroDivisionError"
+  },
+  {
+   "kind": "example",
+   "name": "ch11_ex1",
+   "file": "examples/ch11_ex1.py",
+   "where": "chapter 11, \"Words with holes in them\"",
+   "stdin": null,
+   "expected": "Lemonade costs 85 c.\nTwo cost 170 c.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch11_ex2",
+   "file": "examples/ch11_ex2.py",
+   "where": "chapter 11, \"Words with holes in them\"",
+   "stdin": null,
+   "expected": "{item} costs 30 c.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch11_ex3",
+   "file": "examples/ch11_ex3.py",
+   "where": "chapter 11, \"Words with holes in them\"",
+   "stdin": null,
+   "expected": "[  Badge   ]\nBadge           0.50\nPixel poster   12.50\nMy scarf: 12,480 stitches",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch11_ex4",
+   "file": "examples/ch11_ex4.py",
+   "where": "chapter 11, \"Words with holes in them\"",
+   "stdin": null,
+   "expected": "0.30000000000000004\n0.30",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch11_ex5",
+   "file": "examples/ch11_ex5.py",
+   "where": "chapter 11, \"Words with holes in them\"",
+   "stdin": null,
+   "expected": "|  Edgar Exceptis  |\nEDGAR EXCEPTIS 14\nFirst: E Last: s",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch12_ex1",
+   "file": "examples/ch12_ex1.py",
+   "where": "chapter 12, \"Asking a question\"",
+   "stdin": "inputs/ch12_ex1.txt",
+   "expected": "What is your name? Hello, Edgar! Welcome to Thursdays.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch12_ex2",
+   "file": "examples/ch12_ex2.py",
+   "where": "chapter 12, \"Asking a question\"",
+   "stdin": "inputs/ch12_ex2.txt",
+   "expected": null,
+   "error": "TypeError"
+  },
+  {
+   "kind": "example",
+   "name": "ch12_ex3",
+   "file": "examples/ch12_ex3.py",
+   "where": "chapter 12, \"Asking a question\"",
+   "stdin": "inputs/ch12_ex3.txt",
+   "expected": "Dog's name? Age? Option is 28 in dog years.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch12_ex4",
+   "file": "examples/ch12_ex4.py",
+   "where": "chapter 12, \"Asking a question\"",
+   "stdin": "inputs/ch12_ex4.txt",
+   "expected": null,
+   "error": "ValueError"
+  },
+  {
+   "kind": "example",
+   "name": "ch13_ex1",
+   "file": "examples/ch13_ex1.py",
+   "where": "chapter 13, \"Yes, no and nothing\"",
+   "stdin": null,
+   "expected": "None\nTrue",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch13_ex2",
+   "file": "examples/ch13_ex2.py",
+   "where": "chapter 13, \"Yes, no and nothing\"",
+   "stdin": null,
+   "expected": "True False\nEnough for a day: True\nTrue",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch13_ex3",
+   "file": "examples/ch13_ex3.py",
+   "where": "chapter 13, \"Yes, no and nothing\"",
+   "stdin": null,
+   "expected": "Stay in: True\nGo out: False",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch13_ex4",
+   "file": "examples/ch13_ex4.py",
+   "where": "chapter 13, \"Yes, no and nothing\"",
+   "stdin": null,
+   "expected": "False\nTrue False",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch14_ex1",
+   "file": "examples/ch14_ex1.py",
+   "where": "chapter 14, \"Indents are not decoration\"",
+   "stdin": null,
+   "expected": "No coat today.\nHave a nice day.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch14_ex3",
+   "file": "examples/ch14_ex3.py",
+   "where": "chapter 14, \"Indents are not decoration\"",
+   "stdin": null,
+   "expected": "",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch14_ex4",
+   "file": "examples/ch14_ex4.py",
+   "where": "chapter 14, \"Indents are not decoration\"",
+   "stdin": null,
+   "expected": "Jacket.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch14_ex5",
+   "file": "examples/ch14_ex5.py",
+   "where": "chapter 14, \"Indents are not decoration\"",
+   "stdin": null,
+   "expected": "Layers: 3",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch15_ex1",
+   "file": "examples/ch15_ex1.py",
+   "where": "chapter 15, \"Again, again!\"",
+   "stdin": null,
+   "expected": "Hello, Lina! :)\nHello, Lina! :)\nHello, Lina! :)\nYour turn now.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch15_ex2",
+   "file": "examples/ch15_ex2.py",
+   "where": "chapter 15, \"Again, again!\"",
+   "stdin": null,
+   "expected": "[38][26][14][2]\n2 m left. Time to buy yarn.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch15_ex3",
+   "file": "examples/ch15_ex3.py",
+   "where": "chapter 15, \"Again, again!\"",
+   "stdin": null,
+   "expected": "Again!\nAgain!\nLina has fallen asleep.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch16_ex1",
+   "file": "examples/ch16_ex1.py",
+   "where": "chapter 16, \"Counting with for\"",
+   "stdin": null,
+   "expected": "Stone 1\nStone 2\nStone 3\nAcross!",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch16_ex2",
+   "file": "examples/ch16_ex2.py",
+   "where": "chapter 16, \"Counting with for\"",
+   "stdin": null,
+   "expected": "Total: 45",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch16_ex3",
+   "file": "examples/ch16_ex3.py",
+   "where": "chapter 16, \"Counting with for\"",
+   "stdin": null,
+   "expected": "Multiples of 7: 14\n6 5 3 2 1 Home!",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch16_ex4",
+   "file": "examples/ch16_ex4.py",
+   "where": "chapter 16, \"Counting with for\"",
+   "stdin": null,
+   "expected": "No stone 12. It was the duck.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch17_ex1",
+   "file": "examples/ch17_ex1.py",
+   "where": "chapter 17, \"Loops inside loops\"",
+   "stdin": null,
+   "expected": "   1   2   3   4   5\n   2   4   6   8  10\n   3   6   9  12  15",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch17_ex2",
+   "file": "examples/ch17_ex2.py",
+   "where": "chapter 17, \"Loops inside loops\"",
+   "stdin": null,
+   "expected": "1 \n1 2 \n1 2 3 ",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch17_ex3",
+   "file": "examples/ch17_ex3.py",
+   "where": "chapter 17, \"Loops inside loops\"",
+   "stdin": null,
+   "expected": "#.#.#.#.\n.#.#.#.#\n#.#.#.#.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch18_ex1",
+   "file": "examples/ch18_ex1.py",
+   "where": "chapter 18, \"The sleeping graphics chip\"",
+   "stdin": null,
+   "expected": "One pixel. Can you see it?",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch18_ex2",
+   "file": "examples/ch18_ex2.py",
+   "where": "chapter 18, \"The sleeping graphics chip\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch18_ex3",
+   "file": "examples/ch18_ex3.py",
+   "where": "chapter 18, \"The sleeping graphics chip\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch19_ex1",
+   "file": "examples/ch19_ex1.py",
+   "where": "chapter 19, \"Patterns on the screen\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch19_ex2",
+   "file": "examples/ch19_ex2.py",
+   "where": "chapter 19, \"Patterns on the screen\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch19_ex3",
+   "file": "examples/ch19_ex3.py",
+   "where": "chapter 19, \"Patterns on the screen\"",
+   "stdin": null,
+   "expected": null,
+   "error": "TypeError"
+  },
+  {
+   "kind": "example",
+   "name": "ch19_ex4",
+   "file": "examples/ch19_ex4.py",
+   "where": "chapter 19, \"Patterns on the screen\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch20_ex1",
+   "file": "examples/ch20_ex1.py",
+   "where": "chapter 20, \"Teaching the machine new words\"",
+   "stdin": null,
+   "expected": "Hi, Edgar! Welcome to Room 14.\nHi, Option! Welcome to Room 14.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch20_ex2",
+   "file": "examples/ch20_ex2.py",
+   "where": "chapter 20, \"Teaching the machine new words\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch20_ex3",
+   "file": "examples/ch20_ex3.py",
+   "where": "chapter 20, \"Teaching the machine new words\"",
+   "stdin": null,
+   "expected": null,
+   "error": "NameError"
+  },
+  {
+   "kind": "example",
+   "name": "ch21_ex1",
+   "file": "examples/ch21_ex1.py",
+   "where": "chapter 21, \"Functions that answer\"",
+   "stdin": null,
+   "expected": "Cat: 64\nBoth: 172 squares",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch21_ex2",
+   "file": "examples/ch21_ex2.py",
+   "where": "chapter 21, \"Functions that answer\"",
+   "stdin": null,
+   "expected": "Hello, Lina!\nThe answer was: None\nHello, Edgar!\nNone",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch21_ex3",
+   "file": "examples/ch21_ex3.py",
+   "where": "chapter 21, \"Functions that answer\"",
+   "stdin": null,
+   "expected": "2 is even\n4 is even",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch21_ex4",
+   "file": "examples/ch21_ex4.py",
+   "where": "chapter 21, \"Functions that answer\"",
+   "stdin": null,
+   "expected": "31",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch21_ex5",
+   "file": "examples/ch21_ex5.py",
+   "where": "chapter 21, \"Functions that answer\"",
+   "stdin": null,
+   "expected": "31",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch22_ex1",
+   "file": "examples/ch22_ex1.py",
+   "where": "chapter 22, \"Which name where?\"",
+   "stdin": null,
+   "expected": "The ZM-801 club calls Edgar (glasses)\nThe corridor has Edgar (beanie)",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch22_ex2",
+   "file": "examples/ch22_ex2.py",
+   "where": "chapter 22, \"Which name where?\"",
+   "stdin": null,
+   "expected": null,
+   "error": ""
+  },
+  {
+   "kind": "example",
+   "name": "ch22_ex3",
+   "file": "examples/ch22_ex3.py",
+   "where": "chapter 22, \"Which name where?\"",
+   "stdin": null,
+   "expected": "Left for the club: 7",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch22_ex4",
+   "file": "examples/ch22_ex4.py",
+   "where": "chapter 22, \"Which name where?\"",
+   "stdin": null,
+   "expected": "------------------------\nHappy birthday, Lina!\nFrom the club.\n----------------\nHappy birthday, Option!\nFrom Edgar.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch23_ex1",
+   "file": "examples/ch23_ex1.py",
+   "where": "chapter 23, \"Rows of things\"",
+   "stdin": null,
+   "expected": "First row: green\nRows so far: 3\n['green', 'white', 'green', 'white']",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch23_ex2",
+   "file": "examples/ch23_ex2.py",
+   "where": "chapter 23, \"Rows of things\"",
+   "stdin": null,
+   "expected": "Newest row: orange\nKnit a green row\nKnit a white row\nKnit a orange row\nAny blue? False",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch23_ex3",
+   "file": "examples/ch23_ex3.py",
+   "where": "chapter 23, \"Rows of things\"",
+   "stdin": null,
+   "expected": null,
+   "error": ""
+  },
+  {
+   "kind": "example",
+   "name": "ch23_ex4",
+   "file": "examples/ch23_ex4.py",
+   "where": "chapter 23, \"Rows of things\"",
+   "stdin": null,
+   "expected": "Min: 3 max: 11\nAverage: 7.0 degrees\nIn order: [3, 5, 6, 7, 8, 9, 11]\nFirst three days: [5, 3, 8]",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch23_ex5",
+   "file": "examples/ch23_ex5.py",
+   "where": "chapter 23, \"Rows of things\"",
+   "stdin": null,
+   "expected": "['green', 'orange', 'green', 'white']\nUnpicked: white\n['white', 'green', 'green']",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch23_ex6",
+   "file": "examples/ch23_ex6.py",
+   "where": "chapter 23, \"Rows of things\"",
+   "stdin": null,
+   "expected": "3 + 4 = 7\n2 x 5 = 10\n10 - 7 = 3",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch24_ex1",
+   "file": "examples/ch24_ex1.py",
+   "where": "chapter 24, \"Text is a row of letters\"",
+   "stdin": null,
+   "expected": "L E V E L \nBeads: 5\nV L",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch24_ex2",
+   "file": "examples/ch24_ex2.py",
+   "where": "chapter 24, \"Text is a row of letters\"",
+   "stdin": null,
+   "expected": "race car\nrccr\nracecar",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch24_ex3",
+   "file": "examples/ch24_ex3.py",
+   "where": "chapter 24, \"Text is a row of letters\"",
+   "stdin": null,
+   "expected": "level True\noption False\nnoon True\nlina False",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch24_ex4",
+   "file": "examples/ch24_ex4.py",
+   "where": "chapter 24, \"Text is a row of letters\"",
+   "stdin": null,
+   "expected": null,
+   "error": ""
+  },
+  {
+   "kind": "example",
+   "name": "ch24_ex5",
+   "file": "examples/ch24_ex5.py",
+   "where": "chapter 24, \"Text is a row of letters\"",
+   "stdin": null,
+   "expected": "EDGAR EDGER",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch24_ex6",
+   "file": "examples/ch24_ex6.py",
+   "where": "chapter 24, \"Text is a row of letters\"",
+   "stdin": null,
+   "expected": "['club', 'on', 'thursday', 'at', 'four'] 5\nclub-on-thursday-at-four\nclub on thursday at five\n2 8\nTrue",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch24_ex7",
+   "file": "examples/ch24_ex7.py",
+   "where": "chapter 24, \"Text is a row of letters\"",
+   "stdin": null,
+   "expected": "Vowels: 5 digits: 144\nTrue True",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch25_ex1",
+   "file": "examples/ch25_ex1.py",
+   "where": "chapter 25, \"The librarian's system\"",
+   "stdin": null,
+   "expected": "7\n3 books in the system\nTrue",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch25_ex2",
+   "file": "examples/ch25_ex2.py",
+   "where": "chapter 25, \"The librarian's system\"",
+   "stdin": null,
+   "expected": null,
+   "error": ""
+  },
+  {
+   "kind": "example",
+   "name": "ch25_ex3",
+   "file": "examples/ch25_ex3.py",
+   "where": "chapter 25, \"The librarian's system\"",
+   "stdin": null,
+   "expected": "not here\n7",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch25_ex4",
+   "file": "examples/ch25_ex4.py",
+   "where": "chapter 25, \"The librarian's system\"",
+   "stdin": null,
+   "expected": "Pixel Art   shelf 2\nKnitting    shelf 3\nDragons     shelf 9",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch25_ex5",
+   "file": "examples/ch25_ex5.py",
+   "where": "chapter 25, \"The librarian's system\"",
+   "stdin": null,
+   "expected": "{'apples': 3, 'pretzels': 2, 'carrots': 1}",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch25_ex6",
+   "file": "examples/ch25_ex6.py",
+   "where": "chapter 25, \"The librarian's system\"",
+   "stdin": "inputs/ch25_ex6.txt",
+   "expected": "You are in the hall.\n> You are in the library.\n> No door to the west.\nYou are in the library.\n> ",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch26_ex1",
+   "file": "examples/ch26_ex1.py",
+   "where": "chapter 26, \"Pairs, bags and one-line lists\"",
+   "stdin": null,
+   "expected": "x is 80 and y is 50\n(3, 2)\n3 11",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch26_ex2",
+   "file": "examples/ch26_ex2.py",
+   "where": "chapter 26, \"Pairs, bags and one-line lists\"",
+   "stdin": null,
+   "expected": null,
+   "error": ""
+  },
+  {
+   "kind": "example",
+   "name": "ch26_ex3",
+   "file": "examples/ch26_ex3.py",
+   "where": "chapter 26, \"Pairs, bags and one-line lists\"",
+   "stdin": null,
+   "expected": "1 Pia  2 Edgar  3 Kris  4 Benny  \nPia:03-14 Edgar:11-02 Kris:11-02 Benny:03-14 ",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch26_ex4",
+   "file": "examples/ch26_ex4.py",
+   "where": "chapter 26, \"Pairs, bags and one-line lists\"",
+   "stdin": null,
+   "expected": "Birthday twin: Kris 11-02\nBirthday twin: Benny 03-14\n2 different birthdays",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch26_ex5",
+   "file": "examples/ch26_ex5.py",
+   "where": "chapter 26, \"Pairs, bags and one-line lists\"",
+   "stdin": null,
+   "expected": "4 months on Thursday\nBoth: ['03', '07', '11']\nEither: ['01', '03', '05', '07', '11']\nOnly Tue: ['01']",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch26_ex6",
+   "file": "examples/ch26_ex6.py",
+   "where": "chapter 26, \"Pairs, bags and one-line lists\"",
+   "stdin": null,
+   "expected": "['Pia', 'Edgar', 'Kris', 'Benny']",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch26_ex7",
+   "file": "examples/ch26_ex7.py",
+   "where": "chapter 26, \"Pairs, bags and one-line lists\"",
+   "stdin": null,
+   "expected": "[14, 18, 12, 20, 16] [6, 10, 8]\n{'Pia': 3, 'Edgar': 5, 'Kris': 4}\n12 beads\nTrue True",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch27_ex1",
+   "file": "examples/ch27_ex1.py",
+   "where": "chapter 27, \"Grids of pixels\"",
+   "stdin": null,
+   "expected": "..####..\n.##..##.\n.....##.\n...###..\n.....##.\n.##..##.\n..####..\n........\n8 rows of 8\nPixel x=4, y=3: #\nLit pixels: 23",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch27_ex2",
+   "file": "examples/ch27_ex2.py",
+   "where": "chapter 27, \"Grids of pixels\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch27_ex3",
+   "file": "examples/ch27_ex3.py",
+   "where": "chapter 27, \"Grids of pixels\"",
+   "stdin": null,
+   "expected": "0:9 1:24 2:13 3:2 4:24 5:14 6:10 7:19 8:5 9:9 ",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch28_ex1",
+   "file": "examples/ch28_ex1.py",
+   "where": "chapter 28, \"Two tags, one thing\"",
+   "stdin": null,
+   "expected": "Club: ['green', 'white', 'green', 'orange']\nPia:  ['green', 'white', 'green', 'orange']",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch28_ex2",
+   "file": "examples/ch28_ex2.py",
+   "where": "chapter 28, \"Two tags, one thing\"",
+   "stdin": null,
+   "expected": "True False\nTrue True",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch28_ex3",
+   "file": "examples/ch28_ex3.py",
+   "where": "chapter 28, \"Two tags, one thing\"",
+   "stdin": null,
+   "expected": "5 6",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch28_ex4",
+   "file": "examples/ch28_ex4.py",
+   "where": "chapter 28, \"Two tags, one thing\"",
+   "stdin": null,
+   "expected": "Edger Edgar False",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch29_ex1",
+   "file": "examples/ch29_ex1.py",
+   "where": "chapter 29, \"Copies, shallow and deep\"",
+   "stdin": null,
+   "expected": "00000100\n00000100\n00000100\n00000100\n00000100\n00000100\n00000100\n00000100",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch29_ex2",
+   "file": "examples/ch29_ex2.py",
+   "where": "chapter 29, \"Copies, shallow and deep\"",
+   "stdin": null,
+   "expected": "False\n[0, 0, 1, 0, 0, 0, 0, 0]",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch29_ex3",
+   "file": "examples/ch29_ex3.py",
+   "where": "chapter 29, \"Copies, shallow and deep\"",
+   "stdin": null,
+   "expected": "Backup row 0: [1, 0, 0, 0]\nFalse True",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch29_ex4",
+   "file": "examples/ch29_ex4.py",
+   "where": "chapter 29, \"Copies, shallow and deep\"",
+   "stdin": null,
+   "expected": "Grid row 0:   [1, 0, 0, 0]\nBackup row 0: [0, 0, 0, 0]",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch29_ex5",
+   "file": "examples/ch29_ex5.py",
+   "where": "chapter 29, \"Copies, shallow and deep\"",
+   "stdin": null,
+   "expected": "[[0, 1, 0], [0, 0, 0]]\n[38, 41, 45] [41, 38, 45]\nNone\n[38, 41, 45]",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch29_ex6",
+   "file": "examples/ch29_ex6.py",
+   "where": "chapter 29, \"Copies, shallow and deep\"",
+   "stdin": null,
+   "expected": "['apple']\n['apple', 'pear']",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch29_ex7",
+   "file": "examples/ch29_ex7.py",
+   "where": "chapter 29, \"Copies, shallow and deep\"",
+   "stdin": null,
+   "expected": "['apple']\n['pear']",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch30_ex1",
+   "file": "examples/ch30_ex1.py",
+   "where": "chapter 30, \"Functions that remember\"",
+   "stdin": null,
+   "expected": "NEXT PLEASE!\nROOM 14!\n7",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch30_ex2",
+   "file": "examples/ch30_ex2.py",
+   "where": "chapter 30, \"Functions that remember\"",
+   "stdin": null,
+   "expected": "42 15",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch30_ex3",
+   "file": "examples/ch30_ex3.py",
+   "where": "chapter 30, \"Functions that remember\"",
+   "stdin": null,
+   "expected": null,
+   "error": ""
+  },
+  {
+   "kind": "example",
+   "name": "ch30_ex4",
+   "file": "examples/ch30_ex4.py",
+   "where": "chapter 30, \"Functions that remember\"",
+   "stdin": null,
+   "expected": "1 2\n1 3",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch30_ex5",
+   "file": "examples/ch30_ex5.py",
+   "where": "chapter 30, \"Functions that remember\"",
+   "stdin": null,
+   "expected": "[('Lina', 44), ('Edgar', 47), ('Pia', 52)]\n[('Pia', 52), ('Lina', 44), ('Edgar', 47)]",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch31_ex1",
+   "file": "examples/ch31_ex1.py",
+   "where": "chapter 31, \"A blueprint for things\"",
+   "stdin": null,
+   "expected": "Pia 0\nEdgar 15",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch31_ex2",
+   "file": "examples/ch31_ex2.py",
+   "where": "chapter 31, \"A blueprint for things\"",
+   "stdin": null,
+   "expected": "Edgar 25 points",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch31_ex3",
+   "file": "examples/ch31_ex3.py",
+   "where": "chapter 31, \"A blueprint for things\"",
+   "stdin": null,
+   "expected": null,
+   "error": ""
+  },
+  {
+   "kind": "example",
+   "name": "ch31_ex4",
+   "file": "examples/ch31_ex4.py",
+   "where": "chapter 31, \"A blueprint for things\"",
+   "stdin": null,
+   "expected": "4 legs: None\nOption is here!",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch32_ex1",
+   "file": "examples/ch32_ex1.py",
+   "where": "chapter 32, \"Sprites that move\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch32_ex2",
+   "file": "examples/ch32_ex2.py",
+   "where": "chapter 32, \"Sprites that move\"",
+   "stdin": null,
+   "expected": null,
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch32_ex3",
+   "file": "examples/ch32_ex3.py",
+   "where": "chapter 32, \"Sprites that move\"",
+   "stdin": null,
+   "expected": "Caught in frame 29",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch33_ex1",
+   "file": "examples/ch33_ex1.py",
+   "where": "chapter 33, \"When things go wrong\"",
+   "stdin": "inputs/ch33_ex1.txt",
+   "expected": null,
+   "error": "ValueError"
+  },
+  {
+   "kind": "example",
+   "name": "ch33_ex2",
+   "file": "examples/ch33_ex2.py",
+   "where": "chapter 33, \"When things go wrong\"",
+   "stdin": null,
+   "expected": "4 is 28 dog years\n(asked about '4')\nNot a number: invalid literal for int() with base 10: 'four'\n(asked about 'four')",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch33_ex3",
+   "file": "examples/ch33_ex3.py",
+   "where": "chapter 33, \"When things go wrong\"",
+   "stdin": null,
+   "expected": "12 for 3: 4\nRefused: biscuits cannot be negative\nNo dogs today: division by zero",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch33_ex4",
+   "file": "examples/ch33_ex4.py",
+   "where": "chapter 33, \"When things go wrong\"",
+   "stdin": null,
+   "expected": null,
+   "error": "TooHot"
+  },
+  {
+   "kind": "example",
+   "name": "ch33_ex5",
+   "file": "examples/ch33_ex5.py",
+   "where": "chapter 33, \"When things go wrong\"",
+   "stdin": null,
+   "expected": "2.5 rounds to 2\n3.5 rounds to 4\n4.5 rounds to 4",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch34_ex1",
+   "file": "examples/ch34_ex1.py",
+   "where": "chapter 34, \"One at a time\"",
+   "stdin": null,
+   "expected": "Again! (1)\nAgain! (2)\nAgain! (3)",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch34_ex2",
+   "file": "examples/ch34_ex2.py",
+   "where": "chapter 34, \"One at a time\"",
+   "stdin": null,
+   "expected": null,
+   "error": "StopIteration"
+  },
+  {
+   "kind": "example",
+   "name": "ch34_ex3",
+   "file": "examples/ch34_ex3.py",
+   "where": "chapter 34, \"One at a time\"",
+   "stdin": null,
+   "expected": "Thursday 1 green\nThursday 2 green\nThursday 3 white\nThursday 4 white\nThursday 5 green",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch34_ex4",
+   "file": "examples/ch34_ex4.py",
+   "where": "chapter 34, \"One at a time\"",
+   "stdin": null,
+   "expected": "Round 1\n  Pia knits row 1\n  Edgar draws pixel 1\n  Lina says again 1\nRound 2\n  Pia knits row 2\n  Edgar draws pixel 2\n  Lina says again 2",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch35_ex1",
+   "file": "examples/ch35_ex1.py",
+   "where": "chapter 35, \"A function that calls itself\"",
+   "stdin": null,
+   "expected": "3 2 1 Go!",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch35_ex2",
+   "file": "examples/ch35_ex2.py",
+   "where": "chapter 35, \"A function that calls itself\"",
+   "stdin": null,
+   "expected": "3! = 6\n4! = 24\n5! = 120",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch35_ex3",
+   "file": "examples/ch35_ex3.py",
+   "where": "chapter 35, \"A function that calls itself\"",
+   "stdin": null,
+   "expected": null,
+   "error": "RecursionError"
+  },
+  {
+   "kind": "example",
+   "name": "ch35_ex4",
+   "file": "examples/ch35_ex4.py",
+   "where": "chapter 35, \"A function that calls itself\"",
+   "stdin": null,
+   "expected": "Try 1: 50? Lower.\nTry 2: 25? Higher.\nTry 3: 37? Yes!\nFound in 3 tries",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch35_ex5",
+   "file": "examples/ch35_ex5.py",
+   "where": "chapter 35, \"A function that calls itself\"",
+   "stdin": null,
+   "expected": "AA.....B....\nAA....BBB...\n.......B..C.\n..........CC\n.DD.....CCC.\n..D.........\nBlots: 4 sizes: [4, 5, 6, 3]",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch36_ex1",
+   "file": "examples/ch36_ex1.py",
+   "where": "chapter 36, \"Proving it\"",
+   "stdin": null,
+   "expected": null,
+   "error": "AssertionError"
+  },
+  {
+   "kind": "example",
+   "name": "ch36_ex2",
+   "file": "examples/ch36_ex2.py",
+   "where": "chapter 36, \"Proving it\"",
+   "stdin": null,
+   "expected": null,
+   "error": "ZeroDivisionError"
+  },
+  {
+   "kind": "example",
+   "name": "ch36_ex3",
+   "file": "examples/ch36_ex3.py",
+   "where": "chapter 36, \"Proving it\"",
+   "stdin": null,
+   "expected": "[2, 5, 8, 1]\n[2, 5, 8, 1]\n[1, 2, 5, 8]\n202 checks passed.",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch36_ex4",
+   "file": "examples/ch36_ex4.py",
+   "where": "chapter 36, \"Proving it\"",
+   "stdin": null,
+   "expected": "vhh brx rq wkxuvgdb\nsee you on thursday",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch37_ex1",
+   "file": "examples/ch37_ex1.py",
+   "where": "chapter 37, \"The maze\"",
+   "stdin": null,
+   "expected": null,
+   "error": "RecursionError"
+  },
+  {
+   "kind": "example",
+   "name": "ch37_ex2",
+   "file": "examples/ch37_ex2.py",
+   "where": "chapter 37, \"The maze\"",
+   "stdin": null,
+   "expected": "Steps to Option: 26\nSquares tried: 51",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch38_ex1",
+   "file": "examples/ch38_ex1.py",
+   "where": "chapter 38, \"A calculator that reads\"",
+   "stdin": "inputs/ch38_ex1.txt",
+   "expected": "2 + 3 * 4 = 14\n-(1 + 2) * 3 = -9\n7 / 0 -> Error: division by zero\n2 * (3 -> Error: missing )\n3 $ 4 -> Error: unexpected '$' at position 3\n2 3 -> Error: something left over",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch39_ex1",
+   "file": "examples/ch39_ex1.py",
+   "where": "chapter 39, \"A walk through town\"",
+   "stdin": null,
+   "expected": "  7 in 4 min\n  3 now\n 12 at 14:35",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch39_ex2",
+   "file": "examples/ch39_ex2.py",
+   "where": "chapter 39, \"A walk through town\"",
+   "stdin": "inputs/ch39_ex2.txt",
+   "expected": "<h1>Winter fair</h1>\n<p>Come and see the <b>maze</b>!</p>\n<ul>\n  <li>the Game of Life</li>\n  <li>biscuits &amp; tea</li>",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch40_ex1",
+   "file": "examples/ch40_ex1.py",
+   "where": "chapter 40, \"Ideas for long evenings\"",
+   "stdin": null,
+   "expected": ".....   .....   .....\n.....   ..#..   .....\n.###.   ..#..   .###.\n.....   ..#..   .....\n.....   .....   .....",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "ch00_ex1",
+   "file": "examples/ch00_ex1.py",
+   "where": "chapter 0, \"Real Python on your own computer\"",
+   "stdin": null,
+   "expected": "Hello from home!\nNo sandbox. Be careful.",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_01_edgars_alien",
+   "file": "answers/01_edgars_alien.py",
+   "where": "tasks/01_edgars_alien.py",
+   "stdin": null,
+   "expected": " #   #\n ## ##\n #####\n # # #\n #####\n  ###",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_02_club_badge",
+   "file": "answers/02_club_badge.py",
+   "where": "tasks/02_club_badge.py",
+   "stdin": null,
+   "expected": "+--------------------+\n| ZM-801 CLUB        |\n| Thursdays: Python  |\n+--------------------+",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_03_parts_list",
+   "file": "answers/03_parts_list.py",
+   "where": "tasks/03_parts_list.py",
+   "stdin": null,
+   "expected": "Processor: the needles\nMemory: the yarn, 64 KB\nStorage: the drawer, 360 KB\nScreen and keyboard: the way in and out",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_04_scarf_stripes",
+   "file": "answers/04_scarf_stripes.py",
+   "where": "tasks/04_scarf_stripes.py",
+   "stdin": null,
+   "expected": "====================\nGGGGWWWWGGGGWWWWGGGG\nGGGGWWWWGGGGWWWWGGGG\n====================",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_05_club_sign",
+   "file": "answers/05_club_sign.py",
+   "where": "tasks/05_club_sign.py",
+   "stdin": null,
+   "expected": "Welcome to the ZM-801 club!\nPython on Thursdays, Rust on Tuesdays.\nOption visits when he likes.",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_06_swap_places",
+   "file": "answers/06_swap_places.py",
+   "where": "tasks/06_swap_places.py",
+   "stdin": null,
+   "expected": "Before: Pia | Edgar\nAfter: Edgar | Pia\nSeats: Lina, Benny, Option\nRotated: Benny, Option, Lina",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_07_label_maker",
+   "file": "answers/07_label_maker.py",
+   "where": "tasks/07_label_maker.py",
+   "stdin": null,
+   "expected": "Name: Option (str)\nAge: 4 (int)\nWeight: 7.5 (float)\nGood dog: True (bool)\nAge next year: 5",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_08_three_bugs",
+   "file": "answers/08_three_bugs.py",
+   "where": "tasks/08_three_bugs.py",
+   "stdin": null,
+   "expected": "Bugs in Room 14\nFound: 3\nFixed: 3 of 3",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_09_lemonade_maths",
+   "file": "answers/09_lemonade_maths.py",
+   "where": "tasks/09_lemonade_maths.py",
+   "stdin": null,
+   "expected": "Lemonade: 6400 ml\nCups: 25\nLeft in the jug: 150 ml\nTakings: 2125 c\nThat is 21 big coins and 25 c",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_10_film_timer",
+   "file": "answers/10_film_timer.py",
+   "where": "tasks/10_film_timer.py",
+   "stdin": null,
+   "expected": "One film: 7385 s\nThat is 2 h 3 min 5 s\nThree films: 22155 s\nThat is 6 h 9 min 15 s",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_11_price_tags",
+   "file": "answers/11_price_tags.py",
+   "where": "tasks/11_price_tags.py",
+   "stdin": null,
+   "expected": "Lemonade          0.85\nBiscuit           0.30\nKnitted scarf    12.00\n----------------------\nTotal            13.15",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_12_dog_years",
+   "file": "answers/12_dog_years.py",
+   "where": "tasks/12_dog_years.py",
+   "stdin": "inputs/12_dog_years.txt",
+   "expected": "Dog's name? Age? Option is 4 in people years and 28 in dog years.\nNext year: 35",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_13_truth_table",
+   "file": "answers/13_truth_table.py",
+   "where": "tasks/13_truth_table.py",
+   "stdin": null,
+   "expected": "a     b     and   or\nTrue  True  True  True\nTrue  False False True\nFalse True  False True\nFalse False False False",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_14_ticket_price",
+   "file": "answers/14_ticket_price.py",
+   "where": "tasks/14_ticket_price.py",
+   "stdin": "inputs/14_ticket_price.txt",
+   "expected": "Age 16: adult, 300 c",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_15_coat_advisor",
+   "file": "answers/15_coat_advisor.py",
+   "where": "tasks/15_coat_advisor.py",
+   "stdin": "inputs/15_coat_advisor.txt",
+   "expected": "12 degrees, rain: jacket and an umbrella.",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_16_countdown",
+   "file": "answers/16_countdown.py",
+   "where": "tasks/16_countdown.py",
+   "stdin": null,
+   "expected": "10 9 8 7 6 5 4 3 2 1 \nLift-off!",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_17_biscuit_budget",
+   "file": "answers/17_biscuit_budget.py",
+   "where": "tasks/17_biscuit_budget.py",
+   "stdin": null,
+   "expected": "Day 1: 17 left\nDay 2: 14 left\nDay 3: 11 left\nDay 4: 8 left\nDay 5: 5 left\nDay 6: 2 left\n2 left for the weekend",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_18_tick_tock",
+   "file": "answers/18_tick_tock.py",
+   "where": "tasks/18_tick_tock.py",
+   "stdin": null,
+   "expected": "1\n2\ntick\n4\ntock\ntick\n7\n8\ntick\ntock\n11\ntick\n13\n14\ntick-tock",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_19_staircase",
+   "file": "answers/19_staircase.py",
+   "where": "tasks/19_staircase.py",
+   "stdin": null,
+   "expected": "1 2 3 4 5 6 7 8 9 10 11 12 14 15 16 \nOption is asleep on step 17.",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_20_star_triangle",
+   "file": "answers/20_star_triangle.py",
+   "where": "tasks/20_star_triangle.py",
+   "stdin": null,
+   "expected": "*\n**\n***\n****\n*****",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_21_knitting_chart",
+   "file": "answers/21_knitting_chart.py",
+   "where": "tasks/21_knitting_chart.py",
+   "stdin": null,
+   "expected": "+---------+\n|....#....|\n|...#.#...|\n|..#...#..|\n|.#.....#.|\n|#...#...#|\n|.#.....#.|\n|..#...#..|\n|...#.#...|\n|....#....|\n+---------+",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_22_first_picture",
+   "file": "answers/22_first_picture.py",
+   "where": "tasks/22_first_picture.py",
+   "stdin": null,
+   "expected": "Picture done.",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_23_chessboard",
+   "file": "answers/23_chessboard.py",
+   "where": "tasks/23_chessboard.py",
+   "stdin": null,
+   "expected": "White squares: 32",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_24_function_plot",
+   "file": "answers/24_function_plot.py",
+   "where": "tasks/24_function_plot.py",
+   "stdin": null,
+   "expected": "They meet at (40, 70)",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_25_forest",
+   "file": "answers/25_forest.py",
+   "where": "tasks/25_forest.py",
+   "stdin": null,
+   "expected": "5 trees planted",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_26_digit_sum",
+   "file": "answers/26_digit_sum.py",
+   "where": "tasks/26_digit_sum.py",
+   "stdin": null,
+   "expected": "1986: 24\n2026: 10\n99999: 45",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_27_leap_years",
+   "file": "answers/27_leap_years.py",
+   "where": "tasks/27_leap_years.py",
+   "stdin": null,
+   "expected": "1984 1988 1992 1996 2000 2004 2008 2012 2016 2020 2024 2028 \n12 leap years",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_28_prime_finder",
+   "file": "answers/28_prime_finder.py",
+   "where": "tasks/28_prime_finder.py",
+   "stdin": null,
+   "expected": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 \n15 primes",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_29_greeting_cards",
+   "file": "answers/29_greeting_cards.py",
+   "where": "tasks/29_greeting_cards.py",
+   "stdin": null,
+   "expected": "+----------------------+\n|    Happy birthday    |\n|        Lina!         |\n|    from the club     |\n+----------------------+\n+----------------------+\n|    Happy birthday    |\n|       Option!        |\n|      from Edgar      |\n+----------------------+\n+--------------+\n|Happy birthday|\n|     Pia!     |\n|from the club |\n+--------------+",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_30_linas_quiz",
+   "file": "answers/30_linas_quiz.py",
+   "where": "tasks/30_linas_quiz.py",
+   "stdin": "inputs/30_linas_quiz.txt",
+   "expected": "3 + 4 = Right!\n2 x 5 = Right!\n10 - 7 = Wrong, it is 3.\n6 + 6 = Right!\nScore: 3 of 4",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_31_word_detective",
+   "file": "answers/31_word_detective.py",
+   "where": "tasks/31_word_detective.py",
+   "stdin": null,
+   "expected": "Words: 12\nLongest: racecar\nSame both ways: racecar noon did level\nVowels: 19",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_32_tiny_adventure",
+   "file": "answers/32_tiny_adventure.py",
+   "where": "tasks/32_tiny_adventure.py",
+   "stdin": "inputs/32_tiny_adventure.txt",
+   "expected": "You are in the hall. Doors: north, east.\n> You cannot go west.\n> You are in the library. Doors: south, east.\n> You are in the storeroom. Doors: west.\n> You take the biscuit.\n> You are in the storeroom. Doors: west.\n> You are in the library. Doors: south, east.\n> You are in the hall. Doors: north, east.\n> You are in room 14. Doors: west.\nOption eats the biscuit. You win!",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_33_birthday_twins",
+   "file": "answers/33_birthday_twins.py",
+   "where": "tasks/33_birthday_twins.py",
+   "stdin": null,
+   "expected": "03-14: Pia, Benny\n11-02: Edgar, Lina, Kris\nDifferent months: 6",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_34_sprite_flip",
+   "file": "answers/34_sprite_flip.py",
+   "where": "tasks/34_sprite_flip.py",
+   "stdin": null,
+   "expected": "##...\n#.#..\n#..#.\n#...#\n#####\n\n...##\n..#.#\n.#..#\n#...#\n#####\n\n#####\n#...#\n#..#.\n#.#..\n##...",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_35_digit_reader",
+   "file": "answers/35_digit_reader.py",
+   "where": "tasks/35_digit_reader.py",
+   "stdin": null,
+   "expected": "Smudge 1 looks like 3 (2 pixels differ)\nSmudge 2 looks like 7 (4 pixels differ)\nSmudge 3 looks like 8 (5 pixels differ)\nShelf 378",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_36_shared_list",
+   "file": "answers/36_shared_list.py",
+   "where": "tasks/36_shared_list.py",
+   "stdin": null,
+   "expected": "Pia: yarn, needles\nEdgar: yarn, needles, graph paper\nSame list? False",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_37_sprite_editor_bug",
+   "file": "answers/37_sprite_editor_bug.py",
+   "where": "tasks/37_sprite_editor_bug.py",
+   "stdin": null,
+   "expected": "#.......\n.#......\n..#.....\n...#....\n....#...\n.....#..\n......#.\n.......#\nPainted: 8\nCopy has its own rows: True",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_38_ticket_machines",
+   "file": "answers/38_ticket_machines.py",
+   "where": "tasks/38_ticket_machines.py",
+   "stdin": null,
+   "expected": "A1 B1 A2 A3 B2\nFastest: Lina 41 s\nOrder: Lina, Edgar, Pia, Benny",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_39_pocket_money",
+   "file": "answers/39_pocket_money.py",
+   "where": "tasks/39_pocket_money.py",
+   "stdin": null,
+   "expected": "Edgar: 500 c\nEdgar: 380 c\nNot enough for 400 c\nEdgar: 380 c\nEdgar: 630 c",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_40_bouncing_ball",
+   "file": "answers/40_bouncing_ball.py",
+   "where": "tasks/40_bouncing_ball.py",
+   "stdin": null,
+   "expected": "After 60 frames: x = 118, y = 58, bounces: 2",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_41_careful_till",
+   "file": "answers/41_careful_till.py",
+   "where": "tasks/41_careful_till.py",
+   "stdin": "inputs/41_careful_till.txt",
+   "expected": "Line 2: '8O' is not a price (invalid literal for int() with base 10: '8O')\nLine 4: '' is not a price (invalid literal for int() with base 10: '')\nLine 5: '-30' is not a price (a price cannot be negative)\n3 prices, total 250 c\nDearest: 120 c",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_42_taking_turns",
+   "file": "answers/42_taking_turns.py",
+   "where": "tasks/42_taking_turns.py",
+   "stdin": null,
+   "expected": "Pia knits row 1\nEdgar draws pixel 1\nLina says again 1\nPia knits row 2\nEdgar draws pixel 2\nLina says again 2\nPia knits row 3\nLina says again 3\nLina says again 4\nAll done after 9 turns",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_43_blob_counter",
+   "file": "answers/43_blob_counter.py",
+   "where": "tasks/43_blob_counter.py",
+   "stdin": null,
+   "expected": "Blots: 6\nSizes: 5 5 4 4 2 1\nBiggest: 5",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_44_secret_cipher",
+   "file": "answers/44_secret_cipher.py",
+   "where": "tasks/44_secret_cipher.py",
+   "stdin": null,
+   "expected": "All 4 checks passed.\nthe kettle is still not allowed",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_45_maze_runner",
+   "file": "answers/45_maze_runner.py",
+   "where": "tasks/45_maze_runner.py",
+   "stdin": null,
+   "expected": "#########\n#S**#***#\n#.#*#*#*#\n#.#***#*#\n#.#####*#\n#...#..B#\n#########\nSteps: 14",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_46_pocket_calculator",
+   "file": "answers/46_pocket_calculator.py",
+   "where": "tasks/46_pocket_calculator.py",
+   "stdin": "inputs/46_pocket_calculator.txt",
+   "expected": "2 + 3 * 4 = 14\n(2 + 3) * 4 = 20\n-3 + 10 / 4 = -0.5\n100 - 7 * (2 + 3) / 5 = 93\n7 / (2 - 2) -> Error: division by zero\n2 * (3 + 4 -> Error: missing )\n3 $ 4 -> Error: unexpected '$' at position 3",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_47_newsletter_html",
+   "file": "answers/47_newsletter_html.py",
+   "where": "tasks/47_newsletter_html.py",
+   "stdin": "inputs/47_newsletter_html.txt",
+   "expected": "<h1>Club news</h1>\n<p>The ZM-801 can <b>draw</b> now. Come on Thursday.</p>\n<h2>Bring</h2>\n<ul>\n  <li>yarn</li>\n  <li>squared paper</li>\n  <li>biscuits for Option</li>\n</ul>\n<p>Tea &amp; biscuits &lt;after&gt; the club.</p>",
+   "error": null
+  },
+  {
+   "kind": "answer",
+   "name": "answer_48_game_of_life",
+   "file": "answers/48_game_of_life.py",
+   "where": "tasks/48_game_of_life.py",
+   "stdin": null,
+   "expected": "Generation 0: 12 alive\nGeneration 10: 12 alive\nGeneration 20: 12 alive\nGeneration 30: 14 alive\nGeneration 40: 7 alive",
+   "error": null
+  }
+ ]
+}

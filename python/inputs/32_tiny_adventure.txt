@@ -1,0 +1,9 @@
+west
+north
+east
+take
+look
+west
+south
+east
+quit

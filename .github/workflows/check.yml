@@ -1,0 +1,22 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the latest stable Rust (what readers get from rustup)
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo build --all-targets
+      - run: python3 check/check.py
+        if: runner.os != 'Windows'
+      - run: python check/check.py
+        if: runner.os == 'Windows'

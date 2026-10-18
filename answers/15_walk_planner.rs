@@ -1,0 +1,20 @@
+fn main() {
+    let raining = true;
+    let windy = false;
+    let temperature = 6;
+    let option_awake = true;
+    if !option_awake {
+        println!("Let him sleep.");
+    } else if raining && windy {
+        println!("Short walk round the block.");
+    } else if raining || temperature < 5 {
+        println!(
+            "Walk with the umbrella and the coat."
+        );
+    } else {
+        println!("Long walk to the park.");
+    }
+    let good_day =
+        !raining && !windy && temperature >= 10;
+    println!("Good day for the beach: {good_day}");
+}
