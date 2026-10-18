@@ -38,8 +38,8 @@ open its `rust` folder.
 Or, with `git`:
 
 ```text
-git clone https://github.com/crowfoundry/basic86-rust-book.git
-cd basic86-rust-book/rust
+git clone https://github.com/crowfoundry/basic86-book-samples.git
+cd basic86-book-samples/rust
 ```
 
 ## 3. Run a program

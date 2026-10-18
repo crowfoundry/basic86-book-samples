@@ -29,8 +29,8 @@ Press the green **Code** button and choose **Download ZIP**, unpack it and
 open its `python` folder. Or, with `git`:
 
 ```text
-git clone https://github.com/crowfoundry/basic86-rust-book.git
-cd basic86-rust-book/python
+git clone https://github.com/crowfoundry/basic86-book-samples.git
+cd basic86-book-samples/python
 ```
 
 ## 3. Run a program
