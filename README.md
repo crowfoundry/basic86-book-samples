@@ -31,6 +31,49 @@ The ears, paws and tail are ready. What belongs between the parentheses on the s
 2. Run the file again. If a whisker moved, count the spaces between the quotation marks.
 3. [Compare your solution](python/answers/01_edgars_alien.py). Can you make the cat wink without moving its nose?
 
+## Read a picture as a grid
+
+### Rust · Can the computer smile?
+
+The screen has two empty rows. The pair of vertical bars on each side must stay in the same columns.
+
+```text
+ .---------------.
+ | .-----------. |
+ | |           | |
+ | |           | |
+ | '-----------' |
+ |  ZM-801   [*] |
+ '---------------'
+[ = = = = = = = = ]
+[ = = ======= = = ]
+```
+
+Open the [Rust starter](rust/tasks/01_draw_zm801.rs). In the third row, replace spaces with two `o` characters. Leave three spaces before, between and after the eyes. Centre a smile below them. If a bar moves, check whether you added a character without removing a space. [See the worked answer](rust/answers/01_draw_zm801.rs).
+
+### Python · Mirror or turn?
+
+In the [sprite exercise](python/tasks/34_sprite_flip.py) each `#` is a filled square and each dot is an empty square. Start with the same letter both times. Where will the tall left stroke land after a reflection? Where will it land after a clockwise quarter-turn?
+
+<details>
+<summary>Compare the three pictures</summary>
+
+```text
+START   MIRROR   TURN
+####.   .####    #####
+#...#   #...#    ..#.#
+####.   .####    ..#.#
+#..#.   .#..#    .##.#
+#...#   #...#    #..#.
+```
+
+The mirror puts the stroke on the right. The turn puts it along the top. Trace the diagonal leg to check which way the letter turned. [Read the program](python/answers/34_sprite_flip.py).
+
+</details>
+
+For another pattern, try [the knitted diamond](python/tasks/21_knitting_chart.py), [the star diamond](rust/tasks/22_diamond.rs) or [a path through a maze](python/tasks/45_maze_runner.py).
+
+
 ## Run on your computer
 
 Ask an adult before installing new tools. Use the green **Code** menu to download a ZIP, or clone the repository. Run these commands from its root.
