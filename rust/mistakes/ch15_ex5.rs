@@ -1,4 +1,4 @@
-// A mistake on purpose, from chapter 15, "A fork in the road", page 55.
+// A mistake on purpose, from chapter 15, "A fork in the road", page 56.
 // The ZM-801 refused to run it, and real Rust refuses too:
 //     rustc --edition 2024 mistakes/ch15_ex5.rs
 // Read the first line of the complaint, then fix it.

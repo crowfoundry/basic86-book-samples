@@ -13,11 +13,11 @@ fn main() {
         }
     }
     let average = sum / 7;
-    println!("Coldest: day {} with {} degrees",
+    println!("Coldest: day {} with {} °C",
         coldest + 1, temps[coldest]);
-    println!("Warmest: day {} with {} degrees",
+    println!("Warmest: day {} with {} °C",
         warmest + 1, temps[warmest]);
-    println!("Average: {average} degrees");
+    println!("Average: {average} °C");
     print!("Warmer than average:");
     for i in 0..temps.len() {
         if temps[i] > average {

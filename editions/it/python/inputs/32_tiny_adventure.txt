@@ -1,0 +1,9 @@
+ovest
+nord
+est
+prendi
+guarda
+ovest
+sud
+est
+esci

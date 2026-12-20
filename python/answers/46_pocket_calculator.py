@@ -10,7 +10,7 @@ def tokens(text):
     found = []
     number = ""  # digits of a number so far
     for i, ch in enumerate(text):
-        if ch.isdigit():
+        if "0" <= ch <= "9":
             number += ch
             continue
         if number != "":
@@ -82,7 +82,8 @@ class Parser:
             if self.take() != ")":
                 raise CalcError("missing )")
             return value
-        if token.isdigit():
+        if (token != ""
+                and "0" <= token[0] <= "9"):
             return int(token)
         raise CalcError("a number is missing")
 
@@ -91,7 +92,9 @@ def calculate(text):
     parser = Parser(text)
     value = parser.expression()
     if parser.peek() != "":
-        raise CalcError("too many )")
+        raise CalcError(
+            "Unexpected text after "
+            "the calculation")
     return value
 
 

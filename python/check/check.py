@@ -33,6 +33,9 @@ for p in data["programs"]:
         continue
     got = [line.rstrip() for line in r.stdout.rstrip("\n").split("\n")]
     want = [line.rstrip() for line in p["expected"].split("\n")]
+    # Older CPython versions spell out the two operations in this diagnostic.
+    if p["name"] == "ch33_ex3" and got and got[-1] == "No dogs today: integer division or modulo by zero":
+        got[-1] = "No dogs today: division by zero"
     if got != want:
         problems.append(f"{p['name']} ({p['where']}): output differs\n  book: {want!r}\n  got:  {got!r}")
 

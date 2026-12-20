@@ -1,4 +1,4 @@
-// A mistake on purpose, from chapter 38, "Sharing safely", page 151.
+// A mistake on purpose, from chapter 38, "Sharing safely", page 154.
 // The ZM-801 refused to run it. Real Rust compiles it, but the program
 // then waits for itself forever: press Ctrl+C to stop it.
 

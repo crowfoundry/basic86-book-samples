@@ -4,5 +4,5 @@ fn main() {
     list.push_str(", milk");
     list.push_str(", more biscuits");
     println!("Shopping: {list}");
-    println!("That is {} letters long.", list.len());
+    println!("That is {} bytes long.", list.len());
 }

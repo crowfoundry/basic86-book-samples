@@ -1,8 +1,10 @@
 # TASK: Dog years
 # POINTS: 10
 # BOOK: 12
-# GOAL: Ask for a dog's name and age, then print the age in dog years (times
-# 7) and what it will be next year. TEST brings its own input.
+# GOAL: Ask for a dog’s name and age. For this exercise, count seven dog years
+# for each calendar year. Print the result for this year and next year.
+# TEST supplies its own answers to your questions, so keep the prompts
+# as shown.
 # INPUT:
 # Option
 # 4

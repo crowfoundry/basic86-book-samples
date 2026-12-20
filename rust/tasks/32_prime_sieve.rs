@@ -5,7 +5,7 @@
 // is still true, cross out (make false) n*n, n*n+n, n*n+2n ... Print the
 // numbers still true, then how many there are.
 // EXPECT:
-// 2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 
+// 2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97
 // 25 primes up to 100
 // END
 fn main() {

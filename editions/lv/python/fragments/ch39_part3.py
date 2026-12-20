@@ -1,0 +1,2 @@
+if saraksta:
+    print("</ul>")

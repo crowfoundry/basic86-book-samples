@@ -8,5 +8,5 @@ fn day_name(n: u32) -> &'static str {
 }
 
 fn main() {
-    println!("Club day is {}.", day_name(3));
+    println!("Club day is {}.", day_name(2));
 }

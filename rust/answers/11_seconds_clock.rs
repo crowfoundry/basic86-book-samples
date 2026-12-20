@@ -4,9 +4,9 @@ fn main() {
     let hours = total % 86400 / 3600;
     let minutes = total % 3600 / 60;
     let seconds = total % 60;
-    println!("{total} seconds is");
+    println!("Converting {total} seconds:");
     println!(
-        "{} days, {} hours, {} minutes and {} seconds",
+        "{} d, {} h, {} min, {} s",
         days, hours, minutes, seconds
     );
 }

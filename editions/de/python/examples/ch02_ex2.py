@@ -1,0 +1,5 @@
+print("   .---.")
+print(" .( o o ).")
+print("( (  Y  ) )")
+print(" U '---' U")
+print("    (u)")

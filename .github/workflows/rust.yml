@@ -4,6 +4,8 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
 jobs:
   check:
     strategy:
@@ -14,8 +16,11 @@ jobs:
     defaults:
       run:
         working-directory: rust
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: python3 ../check.py
+        if: runner.os == 'Linux'
       - run: rustup toolchain install stable --profile minimal && rustup default stable
       - run: cargo build --all-targets
       - run: python check/check.py

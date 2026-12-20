@@ -86,4 +86,4 @@ Windows. This folder holds only the book's code samples, never the book's
 text. It is generated from the book's sources, and changes made here by
 hand are overwritten.
 
-Licence: see [LICENSE](LICENSE).
+Licence: see [LICENSE](../LICENSE).

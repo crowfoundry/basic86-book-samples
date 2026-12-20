@@ -5,9 +5,9 @@
 // the whole-degree average, and list every day warmer than the average
 // on one line.
 // EXPECT:
-// Coldest: day 2 with -1 degrees
-// Warmest: day 6 with 11 degrees
-// Average: 4 degrees
+// Coldest: day 2 with -1 °C
+// Warmest: day 6 with 11 °C
+// Average: 4 °C
 // Warmer than average: day 3 day 4 day 5 day 6
 // END
 fn main() {

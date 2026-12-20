@@ -1,0 +1,24 @@
+// B86-PARTS: lamp,button
+// B86-CIRCUIT: basic
+bool letzter_rohwert=false;
+bool stabil=false;
+bool an=false;
+unsigned long geaendert=0;
+int angenommen=0;
+void setup() {
+  pinMode(4,OUTPUT);
+  pinMode(5,INPUT_PULLUP);
+}
+
+void loop() {
+  bool rohwert=digitalRead(5)==LOW;
+  unsigned long jetzt=millis();
+  if(rohwert!=letzter_rohwert) {
+    letzter_rohwert=rohwert; geaendert=jetzt;}
+  if(jetzt-geaendert>=30 && rohwert!=stabil) {
+    stabil=rohwert;
+    if(stabil) {an=!an; angenommen=angenommen+1;}
+  }
+  digitalWrite(4,an);
+  delay(1);
+}

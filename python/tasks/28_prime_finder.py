@@ -4,7 +4,7 @@
 # GOAL: Write is_prime(n) that tries divisors from 2 while d * d <= n, and
 # print the primes from 1 to 50 on one line, then how many.
 # EXPECT:
-# 2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 
+# 2 3 5 7 11 13 17 19 23 29 31 37 41 43 47
 # 15 primes
 # END
 # The primes from 1 to 50

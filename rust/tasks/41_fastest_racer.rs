@@ -1,9 +1,11 @@
-// TASK: The fastest racer
+// TASK: The typing race
 // POINTS: 25
 // BOOK: 33
-// GOAL: Write faster<'a>(a, b) -> &'a Racer that gives back the racer with the
-// bigger total (the first one on a tie). Run two semi-finals and a
-// final, and print each winner with their total.
+// GOAL: Four club members take a typing test. Each round lasts one minute.
+// Count the words typed in that minute. Write faster<'a>(a, b) -> &'a
+// Racer to return the competitor with the higher three-round total. On a
+// tie, choose the first. Run two semi-finals and a final. Print each
+// winner and their total.
 // EXPECT:
 // Semi-final 1: Gus (143)
 // Semi-final 2: Pia (144)

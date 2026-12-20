@@ -1,4 +1,4 @@
-// A mistake on purpose, from chapter 29, "Lending without giving", page 113.
+// A mistake on purpose, from chapter 29, "Lending without giving", page 114.
 // The ZM-801 refused to run it, and real Rust refuses too:
 //     rustc --edition 2024 mistakes/ch29_ex5.rs
 // Read the first line of the complaint, then fix it.

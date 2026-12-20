@@ -1,7 +1,17 @@
-TODO (owner decision): the licence of this repository is not decided yet.
+BASIC_86 sample code license
+Copyright © 2026 SIA CrowFoundry. All rights reserved.
 
-Options: proprietary ("Copyright (c) 2026 SIA CrowFoundry. All rights
-reserved.") or an open licence for the book's programs. The repository stays
-private until the book launches; settle this before it is made public.
+You may download, copy, run and modify the code examples, exercises, solutions,
+test files and helper scripts in this repository for your own personal study
+or for use with your students in a classroom. Teachers may share original or
+adapted copies with their students for that purpose. Keep this notice with
+copies you share.
 
-Until then: Copyright (c) 2026 SIA CrowFoundry. All rights reserved.
+This permission does not include resale, inclusion in commercial products
+or courses, or public redistribution of the collection. Other uses require
+prior written permission from SIA CrowFoundry. Rights granted by GitHub's
+terms for viewing and forking a public repository on GitHub are unaffected.
+
+This license covers only the sample files in this repository. It grants no
+rights to the books, illustrations, applications, or trademarks.
+The samples are provided as is, without warranties of any kind.

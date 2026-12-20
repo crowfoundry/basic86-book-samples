@@ -1,0 +1,7 @@
+fn main() {
+    let temperatur = 9;
+    if temperatur < 12 {
+        println!("Nimm eine Jacke mit.");
+    }
+    println!("Schönen Tag noch.");
+}

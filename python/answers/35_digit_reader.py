@@ -40,7 +40,7 @@ def draw(picture, left, top, colour):
 shelf = ""
 for i, smudge in enumerate(smudges):
     best = 0
-    fewest = 64  # more than can ever differ
+    fewest = 64  # maximum possible differences
     for digit in range(10):
         clean = zm801.image(f"digit{digit}")
         d = differences(smudge, clean)

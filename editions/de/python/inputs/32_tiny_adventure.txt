@@ -1,0 +1,9 @@
+westen
+norden
+osten
+nimm
+schau
+westen
+süden
+osten
+ende

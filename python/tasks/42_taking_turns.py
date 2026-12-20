@@ -1,9 +1,10 @@
 # TASK: Taking turns
 # POINTS: 15
 # BOOK: 34
-# GOAL: Three generators share the ZM-801: Pia knits 3 rows, Edgar draws 2
-# pixels, Lina says again 4 times. Give each a turn in order until all
-# are done; a finished one leaves the queue. Print the turns.
+# GOAL: Pia has three rows to knit, Edgar has two pixels to draw and Lina
+# wants four turns to say “Again!”. Give each generator one turn at a
+# time and print what it does. When it reaches StopIteration, take it
+# out of the queue. How many turns did they take altogether?
 # EXPECT:
 # Pia knits row 1
 # Edgar draws pixel 1

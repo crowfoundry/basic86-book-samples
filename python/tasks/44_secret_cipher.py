@@ -1,10 +1,10 @@
 # TASK: Secret cipher
 # POINTS: 15
 # BOOK: 36
-# GOAL: Write shift(text, k) that moves every small letter k places on in the
-# alphabet (wrapping from z to a) and leaves everything else. Prove it
-# with four asserts (a known word, wrapping, a space, decoding gives the
-# text back), then decode the Compiler's note with a shift of -3.
+# GOAL: Write shift(text, k) to shift the lower-case letters a to z, wrapping
+# from z back to a. Use four assert checks: a familiar word, a shift
+# past z, a space, and getting the original text back. Then decode the
+# Compiler’s note with a shift of −3.
 # EXPECT:
 # All 4 checks passed.
 # the kettle is still not allowed

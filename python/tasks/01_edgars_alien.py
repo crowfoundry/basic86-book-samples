@@ -1,17 +1,19 @@
 # TASK: Edgar's pixel cat
 # POINTS: 5
 # BOOK: 2
-# GOAL: Edgar drew a cat in his squared notebook. Print it line by line,
-# exactly as EXPECT shows. Every space counts.
+# GOAL: The cat has ears, paws and a curled tail. Add two eyes, a dot between
+# them and a little mouth. Keep the whiskers in place.
 # EXPECT:
-#  #   #
-#  ## ##
-#  #####
-#  # # #
-#  #####
-#   ###
+#    /\_/\
+#   ( o.o )
+#    > ^ <
+#   /     \   )
+#  ( |   | )_/
+#   (_)-(_)
 # END
-# Edgar's pixel cat
-print(" #   #")
-print(" ## ##")
-# TODO: print the other four lines of the cat.
+print("   /\\_/\\")
+print("  (     )")
+print("   >   <")
+print("  /     \\   )")
+print(" ( |   | )_/")
+print("  (_)-(_)")

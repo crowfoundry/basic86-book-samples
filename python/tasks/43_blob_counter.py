@@ -26,8 +26,9 @@ width = len(grid[0])
 
 def fill(x, y):
     """Marks a whole blot, returns its size."""
-    # TODO: 0 outside the page or on a ".", else
-    # mark the cell and add the four neighbours.
+    # TODO: return 0 outside the page or on any cell
+    # other than "#"; otherwise mark it and add
+    # the four neighbours.
     return 1
 
 

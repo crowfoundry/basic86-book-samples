@@ -7,7 +7,7 @@ struct Member {
 fn main() {
     let mut oskar = Member {
         name: String::from("Oskar"),
-        age: 11,
+        age: 12,
         tasks: 25,
     };
     oskar.tasks += 3;

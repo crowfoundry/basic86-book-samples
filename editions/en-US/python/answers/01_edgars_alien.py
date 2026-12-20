@@ -1,0 +1,6 @@
+print("   /\\_/\\")
+print("  ( o.o )")
+print("   > ^ <")
+print("  /     \\   )")
+print(" ( |   | )_/")
+print("  (_)-(_)")

@@ -1,8 +1,6 @@
-# Edgar's pixel cat: one print for each line
-# of the picture, spaces and all.
-print(" #   #")
-print(" ## ##")
-print(" #####")
-print(" # # #")
-print(" #####")
-print("  ###")
+print("   /\\_/\\")
+print("  ( o.o )")
+print("   > ^ <")
+print("  /     \\   )")
+print(" ( |   | )_/")
+print("  (_)-(_)")

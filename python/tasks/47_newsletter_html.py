@@ -7,15 +7,15 @@
 # and & < > become &amp; &lt; &gt;. Read until the input ends.
 # INPUT:
 # # Club news
-# 
+#
 # The ZM-801 can *draw* now.
 # Come on Thursday.
-# 
+#
 # ## Bring
 # - yarn
 # - squared paper
 # - biscuits for Option
-# 
+#
 # Tea & biscuits <after> the club.
 # END
 # EXPECT:

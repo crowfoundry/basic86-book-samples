@@ -1,19 +1,27 @@
 // TASK: Draw the ZM-801
 // POINTS: 5
 // BOOK: 2
-// GOAL: Print a little picture of the ZM-801, one println! per line, exactly
-// as in EXPECT: the spaces and the bars matter.
+// GOAL: The ZM-801 has a keyboard but a blank screen. Add two eyes and a
+// smile. Keep both edges of the screen straight.
 // EXPECT:
-//  ____________
-// |  ________  |
-// | |        | |
-// | |  :-)   | |
-// | |________| |
-// |____________|
-//     ZM-801
+//  .---------------.
+//  | .-----------. |
+//  | |   o   o   | |
+//  | |    '-'    | |
+//  | '-----------' |
+//  |  ZM-801   [*] |
+//  '---------------'
+// [ = = = = = = = = ]
+// [ = = ======= = = ]
 // END
 fn main() {
-    println!(" ____________");
-    println!("|  ________  |");
-    // TODO: the screen, the bottom of the case and the name.
+    println!(" .---------------.");
+    println!(" | .-----------. |");
+    println!(" | |           | |");
+    println!(" | |           | |");
+    println!(" | '-----------' |");
+    println!(" |  ZM-801   [*] |");
+    println!(" '---------------'");
+    println!("[ = = = = = = = = ]");
+    println!("[ = = ======= = = ]");
 }

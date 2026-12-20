@@ -2,11 +2,11 @@
 # and turned a quarter clockwise.
 import zm801
 
-sprite = ["##...",
-          "#.#..",
-          "#..#.",
-          "#...#",
-          "#####"]
+sprite = ["#####",
+          "####.",
+          "#####",
+          "#....",
+          "#...."]
 
 for row in sprite:
     print(row)

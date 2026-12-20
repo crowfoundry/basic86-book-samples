@@ -1,0 +1,9 @@
+oeste
+norte
+este
+tomar
+mirar
+oeste
+sur
+este
+salir

@@ -15,7 +15,7 @@
    "file": "examples/ch02_ex2.py",
    "where": "chapter 2, \"A new boy in Room 14\"",
    "stdin": null,
-   "expected": "U( o o )U\n   ( Y )\n    ---",
+   "expected": "   .---.\n .( o o ).\n( (  Y  ) )\n U '---' U\n    (u)",
    "error": null
   },
   {
@@ -627,7 +627,7 @@
    "file": "examples/ch23_ex2.py",
    "where": "chapter 23, \"Rows of things\"",
    "stdin": null,
-   "expected": "Newest row: orange\nKnit a green row\nKnit a white row\nKnit a orange row\nAny blue? False",
+   "expected": "Newest row: orange\nNext row: green\nNext row: white\nNext row: orange\nAny blue? False",
    "error": null
   },
   {
@@ -1266,7 +1266,7 @@
    "file": "examples/ch38_ex1.py",
    "where": "chapter 38, \"A calculator that reads\"",
    "stdin": "inputs/ch38_ex1.txt",
-   "expected": "2 + 3 * 4 = 14\n-(1 + 2) * 3 = -9\n7 / 0 -> Error: division by zero\n2 * (3 -> Error: missing )\n3 $ 4 -> Error: unexpected '$' at position 3\n2 3 -> Error: something left over",
+   "expected": "2 + 3 * 4 = 14\n-(1 + 2) * 3 = -9\n7 / 0 -> Error: division by zero\n2 * (3 -> Error: missing )\n3 $ 4 -> Error: unexpected '$' at position 3\n2 3 -> Error: Unexpected text after the calculation",
    "error": null
   },
   {
@@ -1298,8 +1298,26 @@
   },
   {
    "kind": "example",
-   "name": "ch00_ex1",
-   "file": "examples/ch00_ex1.py",
+   "name": "appendix91_ex1",
+   "file": "examples/appendix91_ex1.py",
+   "where": "chapter 0, \"A short Python reminder\"",
+   "stdin": null,
+   "expected": "Edgar has 5 biscuits\n|     5|5     |  5   |\n3.14 1,000 05\n'Edgar'",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "appendix91_ex2",
+   "file": "examples/appendix91_ex2.py",
+   "where": "chapter 0, \"A short Python reminder\"",
+   "stdin": null,
+   "expected": "[2, 4, 6]\n[4, 2, 6]",
+   "error": null
+  },
+  {
+   "kind": "example",
+   "name": "appendix93_ex1",
+   "file": "examples/appendix93_ex1.py",
    "where": "chapter 0, \"Real Python on your own computer\"",
    "stdin": null,
    "expected": "Hello from home!\nNo sandbox. Be careful.",
@@ -1311,7 +1329,7 @@
    "file": "answers/01_edgars_alien.py",
    "where": "tasks/01_edgars_alien.py",
    "stdin": null,
-   "expected": " #   #\n ## ##\n #####\n # # #\n #####\n  ###",
+   "expected": "   /\\_/\\\n  ( o.o )\n   > ^ <\n  /     \\   )\n ( |   | )_/\n  (_)-(_)",
    "error": null
   },
   {
@@ -1608,7 +1626,7 @@
    "file": "answers/34_sprite_flip.py",
    "where": "tasks/34_sprite_flip.py",
    "stdin": null,
-   "expected": "##...\n#.#..\n#..#.\n#...#\n#####\n\n...##\n..#.#\n.#..#\n#...#\n#####\n\n#####\n#...#\n#..#.\n#.#..\n##...",
+   "expected": "#####\n####.\n#####\n#....\n#....\n\n#####\n.####\n#####\n....#\n....#\n\n#####\n..###\n..###\n..###\n..#.#",
    "error": null
   },
   {

@@ -5,7 +5,7 @@
 // there were. A year is a leap year if it divides by 4 but not by 100,
 // or if it divides by 400.
 // EXPECT:
-// 1984 1988 1992 1996 2000 2004 2008 2012 2016 2020 2024 2028 
+// 1984 1988 1992 1996 2000 2004 2008 2012 2016 2020 2024 2028
 // 12 leap years
 // END
 fn is_leap(year: i32) -> bool {

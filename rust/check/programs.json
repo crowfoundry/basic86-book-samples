@@ -11,7 +11,7 @@
   {
    "kind": "example",
    "name": "ch03_ex1",
-   "where": "chapter 3, \"How this book works\", page 11",
+   "where": "chapter 3, \"How this book works\", page 12",
    "stdin": null,
    "expected": "Hello from the ZM-801!\nToday I start programming.",
    "exit": 0
@@ -19,7 +19,7 @@
   {
    "kind": "example",
    "name": "ch06_ex1",
-   "where": "chapter 6, \"One box, one number\", page 21",
+   "where": "chapter 6, \"One box, one number\", page 22",
    "stdin": null,
    "expected": "3",
    "exit": 0
@@ -27,7 +27,7 @@
   {
    "kind": "example",
    "name": "ch06_ex2",
-   "where": "chapter 6, \"One box, one number\", page 22",
+   "where": "chapter 6, \"One box, one number\", page 23",
    "stdin": null,
    "expected": "Option ate 3 biscuits this morning.\nI said 3. Not four. 3.",
    "exit": 0
@@ -35,7 +35,7 @@
   {
    "kind": "example",
    "name": "ch07_ex1",
-   "where": "chapter 7, \"Several boxes\", page 24",
+   "where": "chapter 7, \"Several boxes\", page 25",
    "stdin": null,
    "expected": "Option weighs 14 kg.\nThe vet wants 12 kg.",
    "exit": 0
@@ -43,7 +43,7 @@
   {
    "kind": "example",
    "name": "ch07_ex3",
-   "where": "chapter 7, \"Several boxes\", page 25",
+   "where": "chapter 7, \"Several boxes\", page 26",
    "stdin": null,
    "expected": "2 walks make 50 minutes.\n2 walks make 50 minutes.",
    "exit": 0
@@ -51,7 +51,7 @@
   {
    "kind": "example",
    "name": "ch08_ex1",
-   "where": "chapter 8, \"Kinds of boxes\", page 27",
+   "where": "chapter 8, \"Kinds of boxes\", page 28",
    "stdin": null,
    "expected": "Option is 4 years old.\nHungry: true",
    "exit": 0
@@ -59,7 +59,7 @@
   {
    "kind": "example",
    "name": "ch08_ex2",
-   "where": "chapter 8, \"Kinds of boxes\", page 28",
+   "where": "chapter 8, \"Kinds of boxes\", page 29",
    "stdin": null,
    "expected": "Option, 4, true",
    "exit": 0
@@ -67,7 +67,7 @@
   {
    "kind": "example",
    "name": "ch09_ex2",
-   "where": "chapter 9, \"Boxes that change\", page 31",
+   "where": "chapter 9, \"Boxes that change\", page 32",
    "stdin": null,
    "expected": "After breakfast: 7\nAfter lunch: 6\nAfter nobody was looking: 4",
    "exit": 0
@@ -75,7 +75,7 @@
   {
    "kind": "example",
    "name": "ch09_ex3",
-   "where": "chapter 9, \"Boxes that change\", page 32",
+   "where": "chapter 9, \"Boxes that change\", page 33",
    "stdin": null,
    "expected": "10\n7\n14\n2",
    "exit": 0
@@ -83,7 +83,7 @@
   {
    "kind": "example",
    "name": "ch09_ex4",
-   "where": "chapter 9, \"Boxes that change\", page 32",
+   "where": "chapter 9, \"Boxes that change\", page 33",
    "stdin": null,
    "expected": "Option",
    "exit": 0
@@ -91,7 +91,7 @@
   {
    "kind": "example",
    "name": "ch09_ex5",
-   "where": "chapter 9, \"Boxes that change\", page 33",
+   "where": "chapter 9, \"Boxes that change\", page 34",
    "stdin": null,
    "expected": "left: Lina, right: Laura",
    "exit": 0
@@ -99,7 +99,7 @@
   {
    "kind": "example",
    "name": "ch10_ex4",
-   "where": "chapter 10, \"Why the machine needs a translator\", page 36",
+   "where": "chapter 10, \"Why the machine needs a translator\", page 37",
    "stdin": null,
    "expected": "No biscuits are spare. Ever.",
    "exit": 0
@@ -107,7 +107,7 @@
   {
    "kind": "example",
    "name": "ch11_ex1",
-   "where": "chapter 11, \"Sums and brackets\", page 38",
+   "where": "chapter 11, \"Sums and brackets\", page 39",
    "stdin": null,
    "expected": "12\n2\n35\n-7",
    "exit": 0
@@ -115,7 +115,7 @@
   {
    "kind": "example",
    "name": "ch11_ex2",
-   "where": "chapter 11, \"Sums and brackets\", page 39",
+   "where": "chapter 11, \"Sums and brackets\", page 40",
    "stdin": null,
    "expected": "485\n520",
    "exit": 0
@@ -123,7 +123,7 @@
   {
    "kind": "example",
    "name": "ch11_ex3",
-   "where": "chapter 11, \"Sums and brackets\", page 40",
+   "where": "chapter 11, \"Sums and brackets\", page 41",
    "stdin": null,
    "expected": "Takings 480, costs 40, profit 440",
    "exit": 0
@@ -131,7 +131,7 @@
   {
    "kind": "example",
    "name": "ch11_ex4",
-   "where": "chapter 11, \"Sums and brackets\", page 40",
+   "where": "chapter 11, \"Sums and brackets\", page 41",
    "stdin": null,
    "expected": "From -8 to 24 is 32 degrees.",
    "exit": 0
@@ -139,7 +139,7 @@
   {
    "kind": "example",
    "name": "ch12_ex1",
-   "where": "chapter 12, \"Dividing whole things\", page 41",
+   "where": "chapter 12, \"Dividing whole things\", page 42",
    "stdin": null,
    "expected": "Each dog gets 3\nLeft in the packet: 2",
    "exit": 0
@@ -147,7 +147,7 @@
   {
    "kind": "example",
    "name": "ch12_ex2",
-   "where": "chapter 12, \"Dividing whole things\", page 42",
+   "where": "chapter 12, \"Dividing whole things\", page 43",
    "stdin": null,
    "expected": "1330 cents is 13 euros and 30 cents.",
    "exit": 0
@@ -155,7 +155,7 @@
   {
    "kind": "example",
    "name": "ch12_ex3",
-   "where": "chapter 12, \"Dividing whole things\", page 43",
+   "where": "chapter 12, \"Dividing whole things\", page 44",
    "stdin": null,
    "expected": "86 % 2 = 0\n87 % 2 = 1\nIs 86 even? true",
    "exit": 0
@@ -163,7 +163,7 @@
   {
    "kind": "example",
    "name": "ch12_ex4",
-   "where": "chapter 12, \"Dividing whole things\", page 43",
+   "where": "chapter 12, \"Dividing whole things\", page 44",
    "stdin": null,
    "expected": "754 seconds is 12 min 34 s\nLast digit 4, the rest 75",
    "exit": 0
@@ -171,7 +171,7 @@
   {
    "kind": "example",
    "name": "ch12_ex5",
-   "where": "chapter 12, \"Dividing whole things\", page 44",
+   "where": "chapter 12, \"Dividing whole things\", page 45",
    "stdin": null,
    "expected": "",
    "exit": 101
@@ -179,7 +179,7 @@
   {
    "kind": "example",
    "name": "ch13_ex1",
-   "where": "chapter 13, \"Numbers that fit\", page 45",
+   "where": "chapter 13, \"Numbers that fit\", page 46",
    "stdin": null,
    "expected": "i32 holds -2147483648 to 2147483647",
    "exit": 0
@@ -187,7 +187,7 @@
   {
    "kind": "example",
    "name": "ch13_ex2",
-   "where": "chapter 13, \"Numbers that fit\", page 46",
+   "where": "chapter 13, \"Numbers that fit\", page 47",
    "stdin": null,
    "expected": "",
    "exit": 101
@@ -195,7 +195,7 @@
   {
    "kind": "example",
    "name": "ch13_ex3",
-   "where": "chapter 13, \"Numbers that fit\", page 47",
+   "where": "chapter 13, \"Numbers that fit\", page 48",
    "stdin": null,
    "expected": "2306992893004800",
    "exit": 0
@@ -203,7 +203,7 @@
   {
    "kind": "example",
    "name": "ch13_ex4",
-   "where": "chapter 13, \"Numbers that fit\", page 47",
+   "where": "chapter 13, \"Numbers that fit\", page 48",
    "stdin": null,
    "expected": "4 legs, 4000000000 steps",
    "exit": 0
@@ -211,7 +211,7 @@
   {
    "kind": "example",
    "name": "ch13_ex5",
-   "where": "chapter 13, \"Numbers that fit\", page 48",
+   "where": "chapter 13, \"Numbers that fit\", page 49",
    "stdin": null,
    "expected": "About 378432000 seconds.",
    "exit": 0
@@ -219,7 +219,7 @@
   {
    "kind": "example",
    "name": "ch14_ex1",
-   "where": "chapter 14, \"True or false\", page 49",
+   "where": "chapter 14, \"True or false\", page 50",
    "stdin": null,
    "expected": "true\nfalse\ntrue\nfalse",
    "exit": 0
@@ -227,7 +227,7 @@
   {
    "kind": "example",
    "name": "ch14_ex2",
-   "where": "chapter 14, \"True or false\", page 50",
+   "where": "chapter 14, \"True or false\", page 51",
    "stdin": null,
    "expected": "Cold: true\nFreezing: false",
    "exit": 0
@@ -235,7 +235,7 @@
   {
    "kind": "example",
    "name": "ch14_ex3",
-   "where": "chapter 14, \"True or false\", page 51",
+   "where": "chapter 14, \"True or false\", page 52",
    "stdin": null,
    "expected": "Walk: true\nRaining or awake: true",
    "exit": 0
@@ -243,7 +243,7 @@
   {
    "kind": "example",
    "name": "ch15_ex1",
-   "where": "chapter 15, \"A fork in the road\", page 52",
+   "where": "chapter 15, \"A fork in the road\", page 53",
    "stdin": null,
    "expected": "Take a coat.\nHave a nice day.",
    "exit": 0
@@ -251,7 +251,7 @@
   {
    "kind": "example",
    "name": "ch15_ex2",
-   "where": "chapter 15, \"A fork in the road\", page 53",
+   "where": "chapter 15, \"A fork in the road\", page 54",
    "stdin": null,
    "expected": "No coat today.",
    "exit": 0
@@ -259,7 +259,7 @@
   {
    "kind": "example",
    "name": "ch15_ex3",
-   "where": "chapter 15, \"A fork in the road\", page 54",
+   "where": "chapter 15, \"A fork in the road\", page 55",
    "stdin": null,
    "expected": "Buy 1 more biscuits.",
    "exit": 0
@@ -267,7 +267,7 @@
   {
    "kind": "example",
    "name": "ch15_ex4",
-   "where": "chapter 15, \"A fork in the road\", page 54",
+   "where": "chapter 15, \"A fork in the road\", page 55",
    "stdin": null,
    "expected": "Buy 1 more biscuit.",
    "exit": 0
@@ -275,7 +275,7 @@
   {
    "kind": "example",
    "name": "ch15_ex6",
-   "where": "chapter 15, \"A fork in the road\", page 55",
+   "where": "chapter 15, \"A fork in the road\", page 56",
    "stdin": null,
    "expected": "Wear 3 layers.",
    "exit": 0
@@ -283,7 +283,7 @@
   {
    "kind": "example",
    "name": "ch16_ex1",
-   "where": "chapter 16, \"Many roads\", page 56",
+   "where": "chapter 16, \"Many roads\", page 57",
    "stdin": null,
    "expected": "Jumper.",
    "exit": 0
@@ -291,7 +291,7 @@
   {
    "kind": "example",
    "name": "ch16_ex2",
-   "where": "chapter 16, \"Many roads\", page 57",
+   "where": "chapter 16, \"Many roads\", page 58",
    "stdin": null,
    "expected": "Umbrella and a jumper.",
    "exit": 0
@@ -299,7 +299,7 @@
   {
    "kind": "example",
    "name": "ch16_ex3",
-   "where": "chapter 16, \"Many roads\", page 58",
+   "where": "chapter 16, \"Many roads\", page 59",
    "stdin": null,
    "expected": "Walk: true",
    "exit": 0
@@ -307,7 +307,7 @@
   {
    "kind": "example",
    "name": "ch16_ex4",
-   "where": "chapter 16, \"Many roads\", page 58",
+   "where": "chapter 16, \"Many roads\", page 59",
    "stdin": null,
    "expected": "Full price.",
    "exit": 0
@@ -315,7 +315,7 @@
   {
    "kind": "example",
    "name": "ch17_ex1",
-   "where": "chapter 17, \"Again and again\", page 59",
+   "where": "chapter 17, \"Again and again\", page 60",
    "stdin": null,
    "expected": "Hello, Lina!\nHello, Lina!\nHello, Lina!\nThat is enough hellos.",
    "exit": 0
@@ -323,7 +323,7 @@
   {
    "kind": "example",
    "name": "ch17_ex2",
-   "where": "chapter 17, \"Again and again\", page 60",
+   "where": "chapter 17, \"Again and again\", page 61",
    "stdin": null,
    "expected": "Day 1: 7 left\nDay 2: 4 left\nDay 3: 1 left",
    "exit": 0
@@ -331,7 +331,7 @@
   {
    "kind": "example",
    "name": "ch17_ex3",
-   "where": "chapter 17, \"Again and again\", page 61",
+   "where": "chapter 17, \"Again and again\", page 62",
    "stdin": null,
    "expected": "5 4 3 2 1 Go!",
    "exit": 0
@@ -339,7 +339,7 @@
   {
    "kind": "example",
    "name": "ch18_ex1",
-   "where": "chapter 18, \"Stopping and skipping\", page 62",
+   "where": "chapter 18, \"Stopping and skipping\", page 63",
    "stdin": null,
    "expected": "6 days of biscuits, 2 left over",
    "exit": 0
@@ -347,7 +347,7 @@
   {
    "kind": "example",
    "name": "ch18_ex2",
-   "where": "chapter 18, \"Stopping and skipping\", page 63",
+   "where": "chapter 18, \"Stopping and skipping\", page 64",
    "stdin": null,
    "expected": "1 2 4 5 7 8 10 ",
    "exit": 0
@@ -355,7 +355,7 @@
   {
    "kind": "example",
    "name": "ch18_ex3",
-   "where": "chapter 18, \"Stopping and skipping\", page 64",
+   "where": "chapter 18, \"Stopping and skipping\", page 65",
    "stdin": null,
    "expected": "11 posts",
    "exit": 0
@@ -363,7 +363,7 @@
   {
    "kind": "example",
    "name": "ch19_ex1",
-   "where": "chapter 19, \"Counting with for\", page 65",
+   "where": "chapter 19, \"Counting with for\", page 66",
    "stdin": null,
    "expected": "1 x 3 = 3\n2 x 3 = 6\n3 x 3 = 9\n4 x 3 = 12\n5 x 3 = 15",
    "exit": 0
@@ -371,7 +371,7 @@
   {
    "kind": "example",
    "name": "ch19_ex2",
-   "where": "chapter 19, \"Counting with for\", page 66",
+   "where": "chapter 19, \"Counting with for\", page 67",
    "stdin": null,
    "expected": "1 2 3 (while)\n1 2 3 (for)",
    "exit": 0
@@ -379,7 +379,7 @@
   {
    "kind": "example",
    "name": "ch19_ex3",
-   "where": "chapter 19, \"Counting with for\", page 67",
+   "where": "chapter 19, \"Counting with for\", page 68",
    "stdin": null,
    "expected": "Books on 30 shelves: 465",
    "exit": 0
@@ -387,7 +387,7 @@
   {
    "kind": "example",
    "name": "ch19_ex4",
-   "where": "chapter 19, \"Counting with for\", page 67",
+   "where": "chapter 19, \"Counting with for\", page 68",
    "stdin": null,
    "expected": "Even numbers from 1 to 20: 10",
    "exit": 0
@@ -395,7 +395,7 @@
   {
    "kind": "example",
    "name": "ch19_ex5",
-   "where": "chapter 19, \"Counting with for\", page 68",
+   "where": "chapter 19, \"Counting with for\", page 69",
    "stdin": null,
    "expected": "10 9 8 7 6 ",
    "exit": 0
@@ -403,7 +403,7 @@
   {
    "kind": "example",
    "name": "ch20_ex1",
-   "where": "chapter 20, \"Loops inside loops\", page 69",
+   "where": "chapter 20, \"Loops inside loops\", page 70",
    "stdin": null,
    "expected": "1 2 3 4 \n2 4 6 8 \n3 6 9 12 \n4 8 12 16 ",
    "exit": 0
@@ -411,7 +411,7 @@
   {
    "kind": "example",
    "name": "ch20_ex2",
-   "where": "chapter 20, \"Loops inside loops\", page 70",
+   "where": "chapter 20, \"Loops inside loops\", page 71",
    "stdin": null,
    "expected": "The inner block ran 15 times.",
    "exit": 0
@@ -419,7 +419,7 @@
   {
    "kind": "example",
    "name": "ch20_ex3",
-   "where": "chapter 20, \"Loops inside loops\", page 71",
+   "where": "chapter 20, \"Loops inside loops\", page 72",
    "stdin": null,
    "expected": "*\n**\n***\n****",
    "exit": 0
@@ -427,7 +427,7 @@
   {
    "kind": "example",
    "name": "ch20_ex4",
-   "where": "chapter 20, \"Loops inside loops\", page 71",
+   "where": "chapter 20, \"Loops inside loops\", page 72",
    "stdin": null,
    "expected": "   *\n  **\n ***\n****",
    "exit": 0
@@ -435,7 +435,7 @@
   {
    "kind": "example",
    "name": "ch21_ex1",
-   "where": "chapter 21, \"Teaching the machine new words\", page 74",
+   "where": "chapter 21, \"Teaching the machine new words\", page 75",
    "stdin": null,
    "expected": "Hello from the ZM-801!\nHello from the ZM-801!",
    "exit": 0
@@ -443,7 +443,7 @@
   {
    "kind": "example",
    "name": "ch21_ex2",
-   "where": "chapter 21, \"Teaching the machine new words\", page 74",
+   "where": "chapter 21, \"Teaching the machine new words\", page 75",
    "stdin": null,
    "expected": "Hello, Laura!\nHello, Option!\nHello, Mrs Hasha!",
    "exit": 0
@@ -451,7 +451,7 @@
   {
    "kind": "example",
    "name": "ch21_ex3",
-   "where": "chapter 21, \"Teaching the machine new words\", page 75",
+   "where": "chapter 21, \"Teaching the machine new words\", page 76",
    "stdin": null,
    "expected": "Option walked 25 minutes and found 3 puddles.\nOption walked 40 minutes and found 7 puddles.",
    "exit": 0
@@ -459,7 +459,7 @@
   {
    "kind": "example",
    "name": "ch21_ex4",
-   "where": "chapter 21, \"Teaching the machine new words\", page 75",
+   "where": "chapter 21, \"Teaching the machine new words\", page 76",
    "stdin": null,
    "expected": "*\n**\n***\n*****",
    "exit": 0
@@ -467,7 +467,7 @@
   {
    "kind": "example",
    "name": "ch21_ex5",
-   "where": "chapter 21, \"Teaching the machine new words\", page 76",
+   "where": "chapter 21, \"Teaching the machine new words\", page 77",
    "stdin": null,
    "expected": "*********",
    "exit": 0
@@ -475,7 +475,7 @@
   {
    "kind": "example",
    "name": "ch22_ex1",
-   "where": "chapter 22, \"Functions that answer\", page 78",
+   "where": "chapter 22, \"Functions that answer\", page 79",
    "stdin": null,
    "expected": "0 C is 32 F\n37 C is 98 F\n100 C is 212 F",
    "exit": 0
@@ -483,7 +483,7 @@
   {
    "kind": "example",
    "name": "ch22_ex3",
-   "where": "chapter 22, \"Functions that answer\", page 79",
+   "where": "chapter 22, \"Functions that answer\", page 80",
    "stdin": null,
    "expected": "Biscuits in one week: 18",
    "exit": 0
@@ -491,7 +491,7 @@
   {
    "kind": "example",
    "name": "ch22_ex4",
-   "where": "chapter 22, \"Functions that answer\", page 80",
+   "where": "chapter 22, \"Functions that answer\", page 81",
    "stdin": null,
    "expected": "true false\nDay 5: school first\nDay 6: long walk\nDay 7: long walk",
    "exit": 0
@@ -499,7 +499,7 @@
   {
    "kind": "example",
    "name": "ch22_ex5",
-   "where": "chapter 22, \"Functions that answer\", page 81",
+   "where": "chapter 22, \"Functions that answer\", page 82",
    "stdin": null,
    "expected": "9\n-2",
    "exit": 0
@@ -507,14 +507,6 @@
   {
    "kind": "example",
    "name": "ch23_ex1",
-   "where": "chapter 23, \"Which drawer?\", page 83",
-   "stdin": null,
-   "expected": "Wednesday",
-   "exit": 0
-  },
-  {
-   "kind": "example",
-   "name": "ch23_ex2",
    "where": "chapter 23, \"Which drawer?\", page 84",
    "stdin": null,
    "expected": "Wednesday",
@@ -522,8 +514,16 @@
   },
   {
    "kind": "example",
-   "name": "ch23_ex4",
+   "name": "ch23_ex2",
    "where": "chapter 23, \"Which drawer?\", page 85",
+   "stdin": null,
+   "expected": "Wednesday",
+   "exit": 0
+  },
+  {
+   "kind": "example",
+   "name": "ch23_ex4",
+   "where": "chapter 23, \"Which drawer?\", page 86",
    "stdin": null,
    "expected": "73 points: grade C",
    "exit": 0
@@ -531,7 +531,7 @@
   {
    "kind": "example",
    "name": "ch23_ex5",
-   "where": "chapter 23, \"Which drawer?\", page 86",
+   "where": "chapter 23, \"Which drawer?\", page 87",
    "stdin": null,
    "expected": "31: too hot for Option",
    "exit": 0
@@ -539,7 +539,7 @@
   {
    "kind": "example",
    "name": "ch24_ex1",
-   "where": "chapter 24, \"Rows of boxes\", page 87",
+   "where": "chapter 24, \"Rows of boxes\", page 88",
    "stdin": null,
    "expected": "Monday: 4 degrees\nSunday: 8 degrees\nDays written down: 7",
    "exit": 0
@@ -547,7 +547,7 @@
   {
    "kind": "example",
    "name": "ch24_ex2",
-   "where": "chapter 24, \"Rows of boxes\", page 88",
+   "where": "chapter 24, \"Rows of boxes\", page 89",
    "stdin": null,
    "expected": "Sum: 56\nAverage: 8 degrees",
    "exit": 0
@@ -563,7 +563,7 @@
   {
    "kind": "example",
    "name": "ch24_ex4",
-   "where": "chapter 24, \"Rows of boxes\", page 89",
+   "where": "chapter 24, \"Rows of boxes\", page 90",
    "stdin": null,
    "expected": "Bowl 1: 3 biscuits\nBowl 2: 3 biscuits\nBowl 3: 0 biscuits\nBowl 4: 5 biscuits",
    "exit": 0
@@ -571,7 +571,7 @@
   {
    "kind": "example",
    "name": "ch24_ex5",
-   "where": "chapter 24, \"Rows of boxes\", page 90",
+   "where": "chapter 24, \"Rows of boxes\", page 91",
    "stdin": null,
    "expected": "Found 7 numbers.\nThe first is 7 and the last is 49.",
    "exit": 0
@@ -579,15 +579,15 @@
   {
    "kind": "example",
    "name": "ch25_ex1",
-   "where": "chapter 25, \"Text that grows\", page 91",
+   "where": "chapter 25, \"Text that grows\", page 92",
    "stdin": null,
-   "expected": "Shopping: biscuits, milk, more biscuits\nThat is 29 letters long.",
+   "expected": "Shopping: biscuits, milk, more biscuits\nThat is 29 bytes long.",
    "exit": 0
   },
   {
    "kind": "example",
    "name": "ch25_ex2",
-   "where": "chapter 25, \"Text that grows\", page 92",
+   "where": "chapter 25, \"Text that grows\", page 93",
    "stdin": null,
    "expected": "Hello, Option!",
    "exit": 0
@@ -595,7 +595,7 @@
   {
    "kind": "example",
    "name": "ch25_ex3",
-   "where": "chapter 25, \"Text that grows\", page 93",
+   "where": "chapter 25, \"Text that grows\", page 94",
    "stdin": null,
    "expected": "The letter o appears 3 times.",
    "exit": 0
@@ -603,7 +603,7 @@
   {
    "kind": "example",
    "name": "ch25_ex4",
-   "where": "chapter 25, \"Text that grows\", page 93",
+   "where": "chapter 25, \"Text that grows\", page 94",
    "stdin": null,
    "expected": "Ticket for Laura, seat 14\nAfter clear: [] (empty: true)",
    "exit": 0
@@ -611,7 +611,7 @@
   {
    "kind": "example",
    "name": "ch26_ex1",
-   "where": "chapter 26, \"Asking a question\", page 96",
+   "where": "chapter 26, \"Asking a question\", page 97",
    "stdin": "inputs/ch26_ex1.txt",
    "expected": "What is your name?\nHello, Laura!",
    "exit": 0
@@ -619,7 +619,7 @@
   {
    "kind": "example",
    "name": "ch26_ex2",
-   "where": "chapter 26, \"Asking a question\", page 97",
+   "where": "chapter 26, \"Asking a question\", page 98",
    "stdin": "inputs/ch26_ex2.txt",
    "expected": "How old is the dog?\nIn dog years that is about 28.",
    "exit": 0
@@ -627,7 +627,7 @@
   {
    "kind": "example",
    "name": "ch26_ex3",
-   "where": "chapter 26, \"Asking a question\", page 98",
+   "where": "chapter 26, \"Asking a question\", page 99",
    "stdin": "inputs/ch26_ex3.txt",
    "expected": "How old is the dog?\nNext year he will be 5.",
    "exit": 0
@@ -635,7 +635,7 @@
   {
    "kind": "example",
    "name": "ch26_ex4",
-   "where": "chapter 26, \"Asking a question\", page 99",
+   "where": "chapter 26, \"Asking a question\", page 100",
    "stdin": "inputs/ch26_ex4.txt",
    "expected": "",
    "exit": 101
@@ -643,7 +643,7 @@
   {
    "kind": "example",
    "name": "ch26_ex5",
-   "where": "chapter 26, \"Asking a question\", page 99",
+   "where": "chapter 26, \"Asking a question\", page 100",
    "stdin": "inputs/ch26_ex5.txt",
    "expected": "Day 1: 3 biscuits\nDay 2: 2 biscuits\nDay 3: 4 biscuits\nTotal: 9",
    "exit": 0
@@ -651,15 +651,15 @@
   {
    "kind": "example",
    "name": "ch27_ex1",
-   "where": "chapter 27, \"One card, many fields\", page 101",
+   "where": "chapter 27, \"One card, many fields\", page 102",
    "stdin": null,
-   "expected": "Laura is 11 and has solved 27 tasks.",
+   "expected": "Laura is 12 and has solved 27 tasks.",
    "exit": 0
   },
   {
    "kind": "example",
    "name": "ch27_ex2",
-   "where": "chapter 27, \"One card, many fields\", page 102",
+   "where": "chapter 27, \"One card, many fields\", page 103",
    "stdin": null,
    "expected": "Oskar Rustwell: 28 tasks",
    "exit": 0
@@ -667,7 +667,7 @@
   {
    "kind": "example",
    "name": "ch27_ex3",
-   "where": "chapter 27, \"One card, many fields\", page 103",
+   "where": "chapter 27, \"One card, many fields\", page 104",
    "stdin": null,
    "expected": "Option smells a biscuit at Point { x: 3, y: -2 }",
    "exit": 0
@@ -675,7 +675,7 @@
   {
    "kind": "example",
    "name": "ch27_ex4",
-   "where": "chapter 27, \"One card, many fields\", page 103",
+   "where": "chapter 27, \"One card, many fields\", page 105",
    "stdin": null,
    "expected": "Lina raced 3 times. Best: 52 words a minute.",
    "exit": 0
@@ -683,7 +683,7 @@
   {
    "kind": "example",
    "name": "ch27_ex5",
-   "where": "chapter 27, \"One card, many fields\", page 104",
+   "where": "chapter 27, \"One card, many fields\", page 105",
    "stdin": null,
    "expected": "Happy birthday, Gus! Now 13, with 9 tasks solved.",
    "exit": 0
@@ -691,7 +691,7 @@
   {
    "kind": "example",
    "name": "ch28_ex1",
-   "where": "chapter 28, \"Who owns it?\", page 106",
+   "where": "chapter 28, \"Who owns it?\", page 107",
    "stdin": null,
    "expected": "a is 5, b is 5",
    "exit": 0
@@ -699,7 +699,7 @@
   {
    "kind": "example",
    "name": "ch28_ex4",
-   "where": "chapter 28, \"Who owns it?\", page 108",
+   "where": "chapter 28, \"Who owns it?\", page 109",
    "stdin": null,
    "expected": "Option!!!\nOption is still here.",
    "exit": 0
@@ -707,23 +707,23 @@
   {
    "kind": "example",
    "name": "ch29_ex1",
-   "where": "chapter 29, \"Lending without giving\", page 110",
+   "where": "chapter 29, \"Lending without giving\", page 111",
    "stdin": null,
-   "expected": "Option has 6 letters.",
+   "expected": "Option has 6 bytes.",
    "exit": 0
   },
   {
    "kind": "example",
    "name": "ch29_ex2",
-   "where": "chapter 29, \"Lending without giving\", page 111",
+   "where": "chapter 29, \"Lending without giving\", page 112",
    "stdin": null,
-   "expected": "Club meeting on Friday at six\n29 letters for Oskar\nGus says: Club meeting on Friday at six!",
+   "expected": "Club meeting on Friday at six\n29 bytes for Oskar\nGus says: Club meeting on Friday at six!",
    "exit": 0
   },
   {
    "kind": "example",
    "name": "ch29_ex3",
-   "where": "chapter 29, \"Lending without giving\", page 112",
+   "where": "chapter 29, \"Lending without giving\", page 113",
    "stdin": null,
    "expected": "Total: 178\nBest: 52\nRaces run: 4",
    "exit": 0
@@ -731,7 +731,7 @@
   {
    "kind": "example",
    "name": "ch29_ex4",
-   "where": "chapter 29, \"Lending without giving\", page 113",
+   "where": "chapter 29, \"Lending without giving\", page 114",
    "stdin": null,
    "expected": "Lina has solved 31 tasks.\nLina has solved 31 tasks.\nThe card is still in the box: Lina",
    "exit": 0
@@ -739,7 +739,7 @@
   {
    "kind": "example",
    "name": "ch30_ex1",
-   "where": "chapter 30, \"Lending to change\", page 115",
+   "where": "chapter 30, \"Lending to change\", page 116",
    "stdin": null,
    "expected": "Gus is now 14.",
    "exit": 0
@@ -747,7 +747,7 @@
   {
    "kind": "example",
    "name": "ch30_ex2",
-   "where": "chapter 30, \"Lending to change\", page 116",
+   "where": "chapter 30, \"Lending to change\", page 117",
    "stdin": null,
    "expected": "Biscuits in the bowl: 9",
    "exit": 0
@@ -755,7 +755,7 @@
   {
    "kind": "example",
    "name": "ch30_ex3",
-   "where": "chapter 30, \"Lending to change\", page 116",
+   "where": "chapter 30, \"Lending to change\", page 117",
    "stdin": null,
    "expected": "108 c\n76 c\n216 c",
    "exit": 0
@@ -763,7 +763,7 @@
   {
    "kind": "example",
    "name": "ch31_ex1",
-   "where": "chapter 31, \"Cards that can do things\", page 119",
+   "where": "chapter 31, \"Cards that can do things\", page 120",
    "stdin": null,
    "expected": "3 in, full: false\n5 in, full: true",
    "exit": 0
@@ -771,7 +771,7 @@
   {
    "kind": "example",
    "name": "ch31_ex2",
-   "where": "chapter 31, \"Cards that can do things\", page 121",
+   "where": "chapter 31, \"Cards that can do things\", page 122",
    "stdin": null,
    "expected": "Pia has 50 points\nfrom 3 tasks.",
    "exit": 0
@@ -779,7 +779,7 @@
   {
    "kind": "example",
    "name": "ch32_ex1",
-   "where": "chapter 32, \"Maybe something, maybe nothing\", page 123",
+   "where": "chapter 32, \"Maybe something, maybe nothing\", page 124",
    "stdin": null,
    "expected": "Red\nGreen\nYellow\nRed",
    "exit": 0
@@ -787,7 +787,7 @@
   {
    "kind": "example",
    "name": "ch32_ex3",
-   "where": "chapter 32, \"Maybe something, maybe nothing\", page 125",
+   "where": "chapter 32, \"Maybe something, maybe nothing\", page 126",
    "stdin": null,
    "expected": "20 c\nA button!\n200 c: a big coin!",
    "exit": 0
@@ -795,7 +795,7 @@
   {
    "kind": "example",
    "name": "ch32_ex4",
-   "where": "chapter 32, \"Maybe something, maybe nothing\", page 125",
+   "where": "chapter 32, \"Maybe something, maybe nothing\", page 127",
    "stdin": null,
    "expected": "Locker 9 is at 1.\nNo locker 5.",
    "exit": 0
@@ -803,7 +803,7 @@
   {
    "kind": "example",
    "name": "ch32_ex5",
-   "where": "chapter 32, \"Maybe something, maybe nothing\", page 126",
+   "where": "chapter 32, \"Maybe something, maybe nothing\", page 128",
    "stdin": null,
    "expected": "Found 27 at position 2.\nPosition of 5, or 99: 99",
    "exit": 0
@@ -811,7 +811,7 @@
   {
    "kind": "example",
    "name": "ch32_ex6",
-   "where": "chapter 32, \"Maybe something, maybe nothing\", page 127",
+   "where": "chapter 32, \"Maybe something, maybe nothing\", page 128",
    "stdin": null,
    "expected": "",
    "exit": 101
@@ -819,7 +819,7 @@
   {
    "kind": "example",
    "name": "ch32_ex7",
-   "where": "chapter 32, \"Maybe something, maybe nothing\", page 127",
+   "where": "chapter 32, \"Maybe something, maybe nothing\", page 128",
    "stdin": null,
    "expected": "Each dog gets 4.\nNo: there are no dogs to share with.",
    "exit": 0
@@ -827,7 +827,7 @@
   {
    "kind": "example",
    "name": "ch32_ex8",
-   "where": "chapter 32, \"Maybe something, maybe nothing\", page 128",
+   "where": "chapter 32, \"Maybe something, maybe nothing\", page 129",
    "stdin": "inputs/ch32_ex8.txt",
    "expected": "Not a number: invalid digit found in string.",
    "exit": 0
@@ -835,7 +835,7 @@
   {
    "kind": "example",
    "name": "ch33_ex2",
-   "where": "chapter 33, \"How long a loan lasts\", page 130",
+   "where": "chapter 33, \"How long a loan lasts\", page 132",
    "stdin": null,
    "expected": "Option's record jump: 139 cm",
    "exit": 0
@@ -843,7 +843,7 @@
   {
    "kind": "example",
    "name": "ch33_ex5",
-   "where": "chapter 33, \"How long a loan lasts\", page 132",
+   "where": "chapter 33, \"How long a loan lasts\", page 134",
    "stdin": null,
    "expected": "The longer name is Option.",
    "exit": 0
@@ -851,15 +851,15 @@
   {
    "kind": "example",
    "name": "ch33_ex6",
-   "where": "chapter 33, \"How long a loan lasts\", page 132",
+   "where": "chapter 33, \"How long a loan lasts\", page 135",
    "stdin": null,
-   "expected": "Club day is Wednesday.",
+   "expected": "Club day is Tuesday.",
    "exit": 0
   },
   {
    "kind": "example",
    "name": "ch34_ex1",
-   "where": "chapter 34, \"Hunting bugs\", page 134",
+   "where": "chapter 34, \"Hunting bugs\", page 136",
    "stdin": null,
    "expected": "4 is odd: true",
    "exit": 0
@@ -867,7 +867,7 @@
   {
    "kind": "example",
    "name": "ch34_ex2",
-   "where": "chapter 34, \"Hunting bugs\", page 135",
+   "where": "chapter 34, \"Hunting bugs\", page 137",
    "stdin": null,
    "expected": "0 is odd: false\n1 is odd: true\n2 is odd: false\n3 is odd: true\n4 is odd: false",
    "exit": 0
@@ -875,7 +875,7 @@
   {
    "kind": "example",
    "name": "ch34_ex3",
-   "where": "chapter 34, \"Hunting bugs\", page 136",
+   "where": "chapter 34, \"Hunting bugs\", page 138",
    "stdin": null,
    "expected": "day 1: ate 2, total 2\nday 2: ate 4, total 6\nday 3: ate 6, total 12",
    "exit": 0
@@ -883,7 +883,7 @@
   {
    "kind": "example",
    "name": "ch34_ex4",
-   "where": "chapter 34, \"Hunting bugs\", page 136",
+   "where": "chapter 34, \"Hunting bugs\", page 139",
    "stdin": null,
    "expected": "6\n0\n5",
    "exit": 0
@@ -891,15 +891,15 @@
   {
    "kind": "example",
    "name": "ch35_ex1",
-   "where": "chapter 35, \"Projects for the school fair\", page 139",
+   "where": "chapter 35, \"Projects for the school fair\", page 141",
    "stdin": null,
-   "expected": "Expected cups: 52\nJugs to make: 7",
+   "expected": "Expected cups: 53\nJugs to make: 7",
    "exit": 0
   },
   {
    "kind": "example",
    "name": "ch35_ex2",
-   "where": "chapter 35, \"Projects for the school fair\", page 139",
+   "where": "chapter 35, \"Projects for the school fair\", page 141",
    "stdin": null,
    "expected": "Change: 140 c\n  1 x 100 c\n  2 x 20 c\nLeft: 0 c",
    "exit": 0
@@ -907,7 +907,7 @@
   {
    "kind": "example",
    "name": "ch35_ex3",
-   "where": "chapter 35, \"Projects for the school fair\", page 140",
+   "where": "chapter 35, \"Projects for the school fair\", page 142",
    "stdin": null,
    "expected": "Cups  Price\n1     0.60 EUR\n2     1.20 EUR\n3     1.80 EUR\n4     2.10 EUR\n5     2.70 EUR\n6     3.30 EUR",
    "exit": 0
@@ -915,7 +915,7 @@
   {
    "kind": "example",
    "name": "ch37_ex1",
-   "where": "chapter 37, \"Many hands\", page 145",
+   "where": "chapter 37, \"Many hands\", page 147",
    "stdin": null,
    "expected": "12502500 + 37502500 = 50005000",
    "exit": 0
@@ -923,7 +923,7 @@
   {
    "kind": "example",
    "name": "ch37_ex3",
-   "where": "chapter 37, \"Many hands\", page 147",
+   "where": "chapter 37, \"Many hands\", page 149",
    "stdin": null,
    "expected": "8 biscuits",
    "exit": 0
@@ -931,7 +931,7 @@
   {
    "kind": "example",
    "name": "ch37_ex4",
-   "where": "chapter 37, \"Many hands\", page 147",
+   "where": "chapter 37, \"Many hands\", page 150",
    "stdin": null,
    "expected": "Four threads say: 50005000",
    "exit": 0
@@ -939,7 +939,7 @@
   {
    "kind": "example",
    "name": "ch38_ex1",
-   "where": "chapter 38, \"Sharing safely\", page 149",
+   "where": "chapter 38, \"Sharing safely\", page 152",
    "stdin": null,
    "expected": "Visitors today: 300",
    "exit": 0
@@ -947,7 +947,7 @@
   {
    "kind": "example",
    "name": "ch39_ex2",
-   "where": "chapter 39, \"Ideas for long evenings\", page 154",
+   "where": "chapter 39, \"Ideas for long evenings\", page 157",
    "stdin": null,
    "expected": "86 -> 5\n1986 -> 6\n2026 -> 1\n999999 -> 9",
    "exit": 0
@@ -957,7 +957,7 @@
    "name": "answer_01_draw_zm801",
    "where": "tasks/01_draw_zm801.rs",
    "stdin": null,
-   "expected": " ____________\n|  ________  |\n| |        | |\n| |  :-)   | |\n| |________| |\n|____________|\n    ZM-801",
+   "expected": " .---------------.\n | .-----------. |\n | |   o   o   | |\n | |    '-'    | |\n | '-----------' |\n |  ZM-801   [*] |\n '---------------'\n[ = = = = = = = = ]\n[ = = ======= = = ]",
    "exit": 0
   },
   {
@@ -1037,7 +1037,7 @@
    "name": "answer_11_seconds_clock",
    "where": "tasks/11_seconds_clock.rs",
    "stdin": null,
-   "expected": "100000 seconds is\n1 days, 3 hours, 46 minutes and 40 seconds",
+   "expected": "Converting 100000 seconds:\n1 d, 3 h, 46 min, 40 s",
    "exit": 0
   },
   {
@@ -1085,7 +1085,7 @@
    "name": "answer_17_biscuit_budget",
    "where": "tasks/17_biscuit_budget.rs",
    "stdin": null,
-   "expected": "Day 1: 7 left\nDay 2: 4 left\nDay 3: 1 left\nOption has 1 biscuits for the weekend.",
+   "expected": "Day 1: 7 left\nDay 2: 4 left\nDay 3: 1 left\nOption's biscuits for the weekend: 1",
    "exit": 0
   },
   {
@@ -1197,7 +1197,7 @@
    "name": "answer_31_weather_week",
    "where": "tasks/31_weather_week.rs",
    "stdin": null,
-   "expected": "Coldest: day 2 with -1 degrees\nWarmest: day 6 with 11 degrees\nAverage: 4 degrees\nWarmer than average: day 3 day 4 day 5 day 6",
+   "expected": "Coldest: day 2 with -1 °C\nWarmest: day 6 with 11 °C\nAverage: 4 °C\nWarmer than average: day 3 day 4 day 5 day 6",
    "exit": 0
   },
   {

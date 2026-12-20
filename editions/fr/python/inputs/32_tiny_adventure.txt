@@ -1,0 +1,9 @@
+ouest
+nord
+est
+prendre
+regarder
+ouest
+sud
+est
+quitter

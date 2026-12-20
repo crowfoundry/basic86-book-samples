@@ -4,6 +4,8 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
 jobs:
   check:
     strategy:
@@ -14,11 +16,14 @@ jobs:
     defaults:
       run:
         working-directory: python
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: python3 ../check.py
+        if: runner.os == 'Linux'
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: "3.14"
       - run: python check/check.py
         if: runner.os == 'Windows'
       - run: python3 check/check.py

@@ -8,7 +8,7 @@ fn main() {
         day += 1;
     }
     println!(
-        "Option has {} biscuits for the weekend.",
+        "Option's biscuits for the weekend: {}",
         biscuits
     );
 }

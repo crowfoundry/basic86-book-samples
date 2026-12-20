@@ -7,7 +7,7 @@ struct Member {
 fn main() {
     let laura = Member {
         name: String::from("Laura"),
-        age: 11,
+        age: 12,
         tasks: 27,
     };
     println!("{} is {} and has solved {} tasks.",

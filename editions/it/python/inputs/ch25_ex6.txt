@@ -1,0 +1,3 @@
+nord
+ovest
+stop

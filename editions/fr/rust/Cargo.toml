@@ -1,0 +1,392 @@
+[package]
+name = "basic86-rust-book"
+version = "1.0.0"
+edition = "2024"
+publish = false
+autobins = false
+
+[dependencies]
+
+[[bin]]
+name = "task_01_draw_zm801"
+path = "tasks/01_draw_zm801.rs"
+
+[[bin]]
+name = "answer_01_draw_zm801"
+path = "answers/01_draw_zm801.rs"
+
+[[bin]]
+name = "task_02_club_badge"
+path = "tasks/02_club_badge.rs"
+
+[[bin]]
+name = "answer_02_club_badge"
+path = "answers/02_club_badge.rs"
+
+[[bin]]
+name = "task_03_three_rooms"
+path = "tasks/03_three_rooms.rs"
+
+[[bin]]
+name = "answer_03_three_rooms"
+path = "answers/03_three_rooms.rs"
+
+[[bin]]
+name = "task_04_toast_in_order"
+path = "tasks/04_toast_in_order.rs"
+
+[[bin]]
+name = "answer_04_toast_in_order"
+path = "answers/04_toast_in_order.rs"
+
+[[bin]]
+name = "task_05_club_sign"
+path = "tasks/05_club_sign.rs"
+
+[[bin]]
+name = "answer_05_club_sign"
+path = "answers/05_club_sign.rs"
+
+[[bin]]
+name = "task_06_swap_boxes"
+path = "tasks/06_swap_boxes.rs"
+
+[[bin]]
+name = "answer_06_swap_boxes"
+path = "answers/06_swap_boxes.rs"
+
+[[bin]]
+name = "task_07_label_maker"
+path = "tasks/07_label_maker.rs"
+
+[[bin]]
+name = "answer_07_label_maker"
+path = "answers/07_label_maker.rs"
+
+[[bin]]
+name = "task_08_piggy_bank"
+path = "tasks/08_piggy_bank.rs"
+
+[[bin]]
+name = "answer_08_piggy_bank"
+path = "answers/08_piggy_bank.rs"
+
+[[bin]]
+name = "task_09_quiet_warnings"
+path = "tasks/09_quiet_warnings.rs"
+
+[[bin]]
+name = "answer_09_quiet_warnings"
+path = "answers/09_quiet_warnings.rs"
+
+[[bin]]
+name = "task_10_bus_fares"
+path = "tasks/10_bus_fares.rs"
+
+[[bin]]
+name = "answer_10_bus_fares"
+path = "answers/10_bus_fares.rs"
+
+[[bin]]
+name = "task_11_seconds_clock"
+path = "tasks/11_seconds_clock.rs"
+
+[[bin]]
+name = "answer_11_seconds_clock"
+path = "answers/11_seconds_clock.rs"
+
+[[bin]]
+name = "task_12_century_seconds"
+path = "tasks/12_century_seconds.rs"
+
+[[bin]]
+name = "answer_12_century_seconds"
+path = "answers/12_century_seconds.rs"
+
+[[bin]]
+name = "task_13_truth_table"
+path = "tasks/13_truth_table.rs"
+
+[[bin]]
+name = "answer_13_truth_table"
+path = "answers/13_truth_table.rs"
+
+[[bin]]
+name = "task_14_ticket_price"
+path = "tasks/14_ticket_price.rs"
+
+[[bin]]
+name = "answer_14_ticket_price"
+path = "answers/14_ticket_price.rs"
+
+[[bin]]
+name = "task_15_walk_planner"
+path = "tasks/15_walk_planner.rs"
+
+[[bin]]
+name = "answer_15_walk_planner"
+path = "answers/15_walk_planner.rs"
+
+[[bin]]
+name = "task_16_countdown"
+path = "tasks/16_countdown.rs"
+
+[[bin]]
+name = "answer_16_countdown"
+path = "answers/16_countdown.rs"
+
+[[bin]]
+name = "task_17_biscuit_budget"
+path = "tasks/17_biscuit_budget.rs"
+
+[[bin]]
+name = "answer_17_biscuit_budget"
+path = "answers/17_biscuit_budget.rs"
+
+[[bin]]
+name = "task_18_staircase"
+path = "tasks/18_staircase.rs"
+
+[[bin]]
+name = "answer_18_staircase"
+path = "answers/18_staircase.rs"
+
+[[bin]]
+name = "task_19_times_table"
+path = "tasks/19_times_table.rs"
+
+[[bin]]
+name = "answer_19_times_table"
+path = "answers/19_times_table.rs"
+
+[[bin]]
+name = "task_20_tick_tock"
+path = "tasks/20_tick_tock.rs"
+
+[[bin]]
+name = "answer_20_tick_tock"
+path = "answers/20_tick_tock.rs"
+
+[[bin]]
+name = "task_21_star_triangle"
+path = "tasks/21_star_triangle.rs"
+
+[[bin]]
+name = "answer_21_star_triangle"
+path = "answers/21_star_triangle.rs"
+
+[[bin]]
+name = "task_22_diamond"
+path = "tasks/22_diamond.rs"
+
+[[bin]]
+name = "answer_22_diamond"
+path = "answers/22_diamond.rs"
+
+[[bin]]
+name = "task_23_temperature_table"
+path = "tasks/23_temperature_table.rs"
+
+[[bin]]
+name = "answer_23_temperature_table"
+path = "answers/23_temperature_table.rs"
+
+[[bin]]
+name = "task_24_guess_checker"
+path = "tasks/24_guess_checker.rs"
+
+[[bin]]
+name = "answer_24_guess_checker"
+path = "answers/24_guess_checker.rs"
+
+[[bin]]
+name = "task_25_digit_sum"
+path = "tasks/25_digit_sum.rs"
+
+[[bin]]
+name = "answer_25_digit_sum"
+path = "answers/25_digit_sum.rs"
+
+[[bin]]
+name = "task_26_largest_of_three"
+path = "tasks/26_largest_of_three.rs"
+
+[[bin]]
+name = "answer_26_largest_of_three"
+path = "answers/26_largest_of_three.rs"
+
+[[bin]]
+name = "task_27_leap_years"
+path = "tasks/27_leap_years.rs"
+
+[[bin]]
+name = "answer_27_leap_years"
+path = "answers/27_leap_years.rs"
+
+[[bin]]
+name = "task_28_prime_finder"
+path = "tasks/28_prime_finder.rs"
+
+[[bin]]
+name = "answer_28_prime_finder"
+path = "answers/28_prime_finder.rs"
+
+[[bin]]
+name = "task_29_perfect_numbers"
+path = "tasks/29_perfect_numbers.rs"
+
+[[bin]]
+name = "answer_29_perfect_numbers"
+path = "answers/29_perfect_numbers.rs"
+
+[[bin]]
+name = "task_30_month_lengths"
+path = "tasks/30_month_lengths.rs"
+
+[[bin]]
+name = "answer_30_month_lengths"
+path = "answers/30_month_lengths.rs"
+
+[[bin]]
+name = "task_31_weather_week"
+path = "tasks/31_weather_week.rs"
+
+[[bin]]
+name = "answer_31_weather_week"
+path = "answers/31_weather_week.rs"
+
+[[bin]]
+name = "task_32_prime_sieve"
+path = "tasks/32_prime_sieve.rs"
+
+[[bin]]
+name = "answer_32_prime_sieve"
+path = "answers/32_prime_sieve.rs"
+
+[[bin]]
+name = "task_33_word_detective"
+path = "tasks/33_word_detective.rs"
+
+[[bin]]
+name = "answer_33_word_detective"
+path = "answers/33_word_detective.rs"
+
+[[bin]]
+name = "task_34_shop_till"
+path = "tasks/34_shop_till.rs"
+
+[[bin]]
+name = "answer_34_shop_till"
+path = "answers/34_shop_till.rs"
+
+[[bin]]
+name = "task_35_pocket_money"
+path = "tasks/35_pocket_money.rs"
+
+[[bin]]
+name = "answer_35_pocket_money"
+path = "answers/35_pocket_money.rs"
+
+[[bin]]
+name = "task_36_name_badges"
+path = "tasks/36_name_badges.rs"
+
+[[bin]]
+name = "answer_36_name_badges"
+path = "answers/36_name_badges.rs"
+
+[[bin]]
+name = "task_37_scoreboard"
+path = "tasks/37_scoreboard.rs"
+
+[[bin]]
+name = "answer_37_scoreboard"
+path = "answers/37_scoreboard.rs"
+
+[[bin]]
+name = "task_38_lemonade_stall"
+path = "tasks/38_lemonade_stall.rs"
+
+[[bin]]
+name = "answer_38_lemonade_stall"
+path = "answers/38_lemonade_stall.rs"
+
+[[bin]]
+name = "task_39_parking_meter"
+path = "tasks/39_parking_meter.rs"
+
+[[bin]]
+name = "answer_39_parking_meter"
+path = "answers/39_parking_meter.rs"
+
+[[bin]]
+name = "task_40_careful_till"
+path = "tasks/40_careful_till.rs"
+
+[[bin]]
+name = "answer_40_careful_till"
+path = "answers/40_careful_till.rs"
+
+[[bin]]
+name = "task_41_fastest_racer"
+path = "tasks/41_fastest_racer.rs"
+
+[[bin]]
+name = "answer_41_fastest_racer"
+path = "answers/41_fastest_racer.rs"
+
+[[bin]]
+name = "task_42_overflow_detective"
+path = "tasks/42_overflow_detective.rs"
+
+[[bin]]
+name = "answer_42_overflow_detective"
+path = "answers/42_overflow_detective.rs"
+
+[[bin]]
+name = "task_43_collatz_steps"
+path = "tasks/43_collatz_steps.rs"
+
+[[bin]]
+name = "answer_43_collatz_steps"
+path = "answers/43_collatz_steps.rs"
+
+[[bin]]
+name = "task_44_change_machine"
+path = "tasks/44_change_machine.rs"
+
+[[bin]]
+name = "answer_44_change_machine"
+path = "answers/44_change_machine.rs"
+
+[[bin]]
+name = "task_45_rounding_till"
+path = "tasks/45_rounding_till.rs"
+
+[[bin]]
+name = "answer_45_rounding_till"
+path = "answers/45_rounding_till.rs"
+
+[[bin]]
+name = "task_46_prime_hunters"
+path = "tasks/46_prime_hunters.rs"
+
+[[bin]]
+name = "answer_46_prime_hunters"
+path = "answers/46_prime_hunters.rs"
+
+[[bin]]
+name = "task_47_fair_tally"
+path = "tasks/47_fair_tally.rs"
+
+[[bin]]
+name = "answer_47_fair_tally"
+path = "answers/47_fair_tally.rs"
+
+[[bin]]
+name = "task_48_roman_numerals"
+path = "tasks/48_roman_numerals.rs"
+
+[[bin]]
+name = "answer_48_roman_numerals"
+path = "answers/48_roman_numerals.rs"

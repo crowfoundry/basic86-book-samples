@@ -7,7 +7,7 @@
 // Day 1: 7 left
 // Day 2: 4 left
 // Day 3: 1 left
-// Option has 1 biscuits for the weekend.
+// Option's biscuits for the weekend: 1
 // END
 fn main() {
     let mut biscuits = 10;

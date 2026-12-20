@@ -4,7 +4,7 @@
 # GOAL: Count down from 10 to 1 on one line with while, then announce
 # lift-off.
 # EXPECT:
-# 10 9 8 7 6 5 4 3 2 1 
+# 10 9 8 7 6 5 4 3 2 1
 # Lift-off!
 # END
 # Countdown

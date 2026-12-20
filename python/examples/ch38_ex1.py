@@ -5,7 +5,7 @@ def tokens(text):
     result = []
     number = ""
     for pos, ch in enumerate(text + " ", 1):
-        if ch.isdigit():
+        if "0" <= ch <= "9":
             number += ch
             continue
         if number != "":
@@ -70,7 +70,9 @@ def calculate(text):
     parser = Parser(text)
     value = parser.expression()
     if parser.peek() is not None:
-        raise CalcError("something left over")
+        raise CalcError(
+            "Unexpected text after "
+            "the calculation")
     return value
 
 while True:

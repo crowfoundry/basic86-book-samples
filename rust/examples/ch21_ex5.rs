@@ -1,5 +1,5 @@
 // Prints the club's star banner.
-// The width must be odd, or the middle star is lost.
+// width is the number of stars across the banner.
 fn banner(width: i32) {
     for _ in 0..width {
         print!("*");
