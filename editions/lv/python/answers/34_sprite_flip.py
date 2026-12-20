@@ -1,12 +1,11 @@
-# Edgara karoga tēls: kāds tas ir, spogulī
-# un pagriezts par ceturtdaļapli.
+# Edgara burts R
 import zm801
 
-tels = ["#####",
+tels = ["####.",
+        "#...#",
         "####.",
-        "#####",
-        "#....",
-        "#...."]
+        "#..#.",
+        "#...#"]
 
 for rinda in tels:
     print(rinda)

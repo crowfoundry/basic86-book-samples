@@ -1,12 +1,11 @@
-# Edgar's flag sprite: as it is, mirrored,
-# and turned a quarter clockwise.
+# Edgar's letter R
 import zm801
 
-sprite = ["#####",
+sprite = ["####.",
+          "#...#",
           "####.",
-          "#####",
-          "#....",
-          "#...."]
+          "#..#.",
+          "#...#"]
 
 for row in sprite:
     print(row)

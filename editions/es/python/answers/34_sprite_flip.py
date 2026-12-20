@@ -1,13 +1,11 @@
-# La figura de la bandera de Edgar: tal cual,
-# en espejo y girada un cuarto de vuelta en el
-# sentido de las agujas del reloj.
+# La letra R de Edgar
 import zm801
 
-figura = ["#####",
+figura = ["####.",
+          "#...#",
           "####.",
-          "#####",
-          "#....",
-          "#...."]
+          "#..#.",
+          "#...#"]
 
 for fila in figura:
     print(fila)

@@ -1,12 +1,11 @@
-# Lo sprite bandiera di Edgar: com'è, allo
-# specchio e girato di un quarto.
+# La lettera R di Edgar
 import zm801
 
-sprite = ["#####",
+sprite = ["####.",
+          "#...#",
           "####.",
-          "#####",
-          "#....",
-          "#...."]
+          "#..#.",
+          "#...#"]
 
 for riga in sprite:
     print(riga)

@@ -1626,7 +1626,7 @@
    "file": "answers/34_sprite_flip.py",
    "where": "tasks/34_sprite_flip.py",
    "stdin": null,
-   "expected": "#####\n####.\n#####\n#....\n#....\n\n#####\n.####\n#####\n....#\n....#\n\n#####\n..###\n..###\n..###\n..#.#",
+   "expected": "####.\n#...#\n####.\n#..#.\n#...#\n\n.####\n#...#\n.####\n.#..#\n#...#\n\n#####\n..#.#\n..#.#\n.##.#\n#..#.",
    "error": null
   },
   {

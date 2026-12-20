@@ -1,38 +1,38 @@
 # MISSIONE: Lo sprite allo specchio
 # PUNTI: 15
 # LIBRO: 27
-# OBIETTIVO: Stampa lo sprite della bandiera di Edgar, 5 per 5, poi la sua immagine
-# allo specchio, poi lo sprite girato di un quarto in senso orario, con
-# una riga vuota in mezzo. Disegna lo sprite girato anche sullo schermo:
-# quadrati bianchi 8 per 8 per i #, angolo in alto a sinistra in (60,
-# 30).
+# OBIETTIVO: Stampa la R di Edgar su una griglia di 5 × 5, poi la sua immagine allo
+# specchio e infine la R originale ruotata di 90° in senso orario.
+# Lascia una riga vuota fra i disegni. Disegna sullo schermo la R
+# ruotata a partire da (60, 30). Usa un quadrato bianco di 8 × 8 pixel
+# per ogni #.
 # ATTESO:
-# #####
 # ####.
-# #####
-# #....
-# #....
+# #...#
+# ####.
+# #..#.
+# #...#
 #
-# #####
 # .####
-# #####
-# ....#
-# ....#
+# #...#
+# .####
+# .#..#
+# #...#
 #
 # #####
-# ..###
-# ..###
-# ..###
 # ..#.#
+# ..#.#
+# .##.#
+# #..#.
 # FINE
-# Lo sprite bandiera di Edgar
+# La lettera R di Edgar
 import zm801
 
-sprite = ["#####",
+sprite = ["####.",
+          "#...#",
           "####.",
-          "#####",
-          "#....",
-          "#...."]
+          "#..#.",
+          "#...#"]
 
 for riga in sprite:
     print(riga)

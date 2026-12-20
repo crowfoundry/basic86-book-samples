@@ -1,37 +1,37 @@
 # UPPGIFT: Spegla figuren
 # POÄNG: 15
 # BOK: 27
-# MÅL: Skriv ut Edgars flagga på 5 gånger 5, sedan dess spegelbild, sedan
-# figuren vriden ett kvarts varv medurs, med en tom rad emellan. Rita
-# den vridna figuren på skärmen också: vita rutor på 8 gånger 8 för #,
-# med övre vänstra hörnet vid (60, 30).
+# MÅL: Skriv ut Edgars R i ett rutnät på 5 × 5, sedan spegelbilden och till
+# sist det ursprungliga R:et vridet ett kvarts varv medurs. Lämna en tom
+# rad mellan bilderna. Rita det vridna R:et på skärmen från (60, 30).
+# Varje # blir en vit kvadrat på 8 × 8 pixlar.
 # FÖRVÄNTAT:
-# #####
 # ####.
-# #####
-# #....
-# #....
+# #...#
+# ####.
+# #..#.
+# #...#
 #
-# #####
 # .####
-# #####
-# ....#
-# ....#
+# #...#
+# .####
+# .#..#
+# #...#
 #
 # #####
-# ..###
-# ..###
-# ..###
 # ..#.#
+# ..#.#
+# .##.#
+# #..#.
 # SLUT
-# Edgars flaggfigur
+# Edgars bokstav R
 import zm801
 
-figur = ["#####",
+figur = ["####.",
+         "#...#",
          "####.",
-         "#####",
-         "#....",
-         "#...."]
+         "#..#.",
+         "#...#"]
 
 for rad in figur:
     print(rad)

@@ -1,12 +1,11 @@
-# Edgars flaggfigur: som den är, speglad,
-# och vriden ett kvarts varv medurs.
+# Edgars bokstav R
 import zm801
 
-figur = ["#####",
+figur = ["####.",
+         "#...#",
          "####.",
-         "#####",
-         "#....",
-         "#...."]
+         "#..#.",
+         "#...#"]
 
 for rad in figur:
     print(rad)

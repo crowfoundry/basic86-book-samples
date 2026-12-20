@@ -1,12 +1,11 @@
-# Edgars Fahnenfigur: wie sie ist, gespiegelt
-# und eine Vierteldrehung im Uhrzeigersinn.
+# Edgars Buchstabe R
 import zm801
 
-figur = ["#####",
+figur = ["####.",
+         "#...#",
          "####.",
-         "#####",
-         "#....",
-         "#...."]
+         "#..#.",
+         "#...#"]
 
 for reihe in figur:
     print(reihe)

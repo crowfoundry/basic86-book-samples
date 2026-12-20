@@ -1,12 +1,11 @@
-# Le lutin drapeau d'Edgar : tel quel, dans
-# le miroir, et tourné d'un quart de tour.
+# La lettre R d’Edgar
 import zm801
 
-lutin = ["#####",
+lutin = ["####.",
+         "#...#",
          "####.",
-         "#####",
-         "#....",
-         "#...."]
+         "#..#.",
+         "#...#"]
 
 for rangee in lutin:
     print(rangee)
